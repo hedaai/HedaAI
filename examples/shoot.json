@@ -1,0 +1,9 @@
+{
+  "product_name": "Stainless steel travel mug with a black lid",
+  "images": ["https://example.com/mug.jpg"],
+  "aspect_ratio": "1:1",
+  "target_market": "amazon_us",
+  "output_scope": "main_only",
+  "exclude_hero": true,
+  "main_modules": ["detail"]
+}

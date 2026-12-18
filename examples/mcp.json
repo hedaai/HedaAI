@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hedaai": {
+      "url": "https://hedaai.com/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer <HEDAAI_API_KEY>"
+      }
+    }
+  }
+}

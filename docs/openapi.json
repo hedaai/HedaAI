@@ -1,0 +1,692 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "HedaAI Product Images API",
+    "version": "v1",
+    "description": "REST endpoints for asynchronous product photography. Use one server per integration."
+  },
+  "externalDocs": {
+    "url": "https://hedaai.com/developers"
+  },
+  "servers": [
+    {
+      "url": "https://hedaai.com/api/v1"
+    },
+    {
+      "url": "https://hedaai.cn/api/v1"
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "paths": {
+    "/account": {
+      "get": {
+        "operationId": "getAccount",
+        "summary": "Check account balance and default kit price",
+        "responses": {
+          "200": {
+            "description": "Successful request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "code": {
+                      "type": "integer"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/Account"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Request failed. Check error_code before retrying.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tasks": {
+      "post": {
+        "operationId": "createTask",
+        "summary": "Create a shoot that incurs charges on success",
+        "responses": {
+          "200": {
+            "description": "Successful request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "code": {
+                      "type": "integer"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/Task"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Request failed. Check error_code before retrying.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Shoot"
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "description": "Reuse this key and the same body when retrying one order.",
+            "schema": {
+              "type": "string",
+              "maxLength": 64
+            }
+          }
+        ]
+      }
+    },
+    "/tasks/{task_id}": {
+      "get": {
+        "operationId": "getTask",
+        "summary": "Read task progress or terminal status",
+        "responses": {
+          "200": {
+            "description": "Successful request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "code": {
+                      "type": "integer"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/Task"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Request failed. Check error_code before retrying.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/tasks/{task_id}/cancel": {
+      "post": {
+        "operationId": "cancelTask",
+        "summary": "Request cancellation",
+        "responses": {
+          "200": {
+            "description": "Successful request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "code": {
+                      "type": "integer"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/Task"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Request failed. Check error_code before retrying.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/products/{product_id}": {
+      "get": {
+        "operationId": "getProduct",
+        "summary": "Retrieve images and listing copy",
+        "responses": {
+          "200": {
+            "description": "Successful request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "code": {
+                      "type": "integer"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "$ref": "#/components/schemas/Product"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Request failed. Check error_code before retrying.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "product_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "Shoot": {
+        "type": "object",
+        "properties": {
+          "product_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "description": "Public image URL or base64 photo. Limit 15 MB per image."
+            },
+            "minItems": 1,
+            "maxItems": 8
+          },
+          "aspect_ratio": {
+            "type": "string",
+            "enum": [
+              "1:1",
+              "2:3",
+              "3:2",
+              "3:4",
+              "4:3",
+              "9:16",
+              "16:9"
+            ]
+          },
+          "category": {
+            "type": "string"
+          },
+          "brand_name": {
+            "type": "string"
+          },
+          "key_features": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 10
+          },
+          "specs": {
+            "type": "object",
+            "properties": {
+              "material": {
+                "type": "string"
+              },
+              "colorway": {
+                "type": "string"
+              },
+              "key_components": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "usage_context": {
+                "type": "string"
+              },
+              "use_scenarios": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "dimensions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "scale": {
+                "type": "string"
+              }
+            }
+          },
+          "target_market": {
+            "type": "string",
+            "example": "amazon_us"
+          },
+          "copy_language": {
+            "type": "string",
+            "example": "en-US"
+          },
+          "aplus_format": {
+            "type": "string",
+            "example": "standard"
+          },
+          "output_scope": {
+            "type": "string",
+            "enum": [
+              "full",
+              "main_only",
+              "aplus_only"
+            ]
+          },
+          "exclude_hero": {
+            "type": "boolean"
+          },
+          "main_modules": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "core_feature",
+                "lifestyle",
+                "ambient_scene",
+                "target_user",
+                "detail",
+                "craftsmanship",
+                "scale",
+                "dimensions",
+                "comparison",
+                "spec_table",
+                "ingredients",
+                "usage_tips",
+                "package",
+                "brand_story",
+                "trust",
+                "seasonal",
+                "multi_scene",
+                "benefit_map",
+                "structure",
+                "exploded_view"
+              ]
+            },
+            "maxItems": 19,
+            "description": "An empty array selects the automatic gallery."
+          },
+          "aplus_modules": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "core_feature",
+                "lifestyle",
+                "ambient_scene",
+                "target_user",
+                "detail",
+                "craftsmanship",
+                "scale",
+                "dimensions",
+                "comparison",
+                "spec_table",
+                "ingredients",
+                "usage_tips",
+                "package",
+                "brand_story",
+                "trust",
+                "seasonal",
+                "multi_scene",
+                "benefit_map",
+                "structure",
+                "exploded_view",
+                "hero"
+              ]
+            },
+            "maxItems": 12,
+            "nullable": true,
+            "description": "Omit for four defaults. An empty array disables A+."
+          },
+          "no_human_models": {
+            "type": "boolean"
+          },
+          "supplementary_text": {
+            "type": "string",
+            "maxLength": 5000
+          },
+          "callback_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Public endpoint for signed terminal events."
+          }
+        },
+        "required": [
+          "product_name",
+          "images",
+          "aspect_ratio"
+        ],
+        "example": {
+          "product_name": "Stainless steel travel mug with a black lid",
+          "images": [
+            "https://example.com/mug.jpg"
+          ],
+          "aspect_ratio": "1:1",
+          "target_market": "amazon_us",
+          "output_scope": "main_only",
+          "exclude_hero": true,
+          "main_modules": [
+            "detail"
+          ]
+        }
+      },
+      "Task": {
+        "type": "object",
+        "properties": {
+          "task_id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "processing",
+              "succeeded",
+              "partial_failed",
+              "failed",
+              "canceled"
+            ]
+          },
+          "progress": {
+            "type": "integer"
+          },
+          "queue_position": {
+            "type": "integer"
+          },
+          "eta_seconds": {
+            "type": "integer"
+          },
+          "product_id": {
+            "type": "string"
+          },
+          "cost_cents": {
+            "type": "integer"
+          },
+          "error": {
+            "type": "string"
+          },
+          "created_at": {
+            "type": "string"
+          },
+          "urls": {
+            "type": "object",
+            "properties": {
+              "get": {
+                "type": "string"
+              },
+              "cancel": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "Product": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "target_market": {
+            "type": "string"
+          },
+          "aspect_ratio": {
+            "type": "string"
+          },
+          "watermarked": {
+            "type": "boolean"
+          },
+          "listing_copy": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "bullet_points": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "description": {
+                "type": "string"
+              },
+              "search_terms": {
+                "type": "string"
+              },
+              "meta_title": {
+                "type": "string"
+              },
+              "meta_description": {
+                "type": "string"
+              },
+              "meta_keywords": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "language": {
+                "type": "string"
+              }
+            }
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slice_id": {
+                  "type": "string"
+                },
+                "section": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "url_2k": {
+                  "type": "string"
+                },
+                "width": {
+                  "type": "integer"
+                },
+                "height": {
+                  "type": "integer"
+                },
+                "sort_order": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "created_at": {
+            "type": "string"
+          }
+        }
+      },
+      "Account": {
+        "type": "object",
+        "properties": {
+          "balance_cents": {
+            "type": "integer"
+          },
+          "paid_balance_cents": {
+            "type": "integer"
+          },
+          "bonus_balance_cents": {
+            "type": "integer"
+          },
+          "has_paid": {
+            "type": "boolean"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "sandbox_watermarked",
+              "live"
+            ]
+          },
+          "price_per_task_cents": {
+            "type": "integer",
+            "description": "Default 12-image set in USD cents."
+          },
+          "key": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "key_prefix": {
+                "type": "string"
+              },
+              "spend_cap_cents": {
+                "type": "integer",
+                "nullable": true
+              },
+              "spent_cents": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer"
+          },
+          "code": {
+            "type": "integer"
+          },
+          "message": {
+            "type": "string"
+          },
+          "error_code": {
+            "type": "string"
+          },
+          "data": {}
+        }
+      }
+    }
+  }
+}

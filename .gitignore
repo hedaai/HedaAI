@@ -1,0 +1,23 @@
+# Public documentation only. Keep local scratch files outside this repository.
+*
+!/.gitignore
+!/AGENTS.md
+!/CLAUDE.md
+!/README.md
+!/README.*.md
+!/llms.txt
+!/docs/
+!/docs/*.md
+!/docs/openapi.json
+!/examples/
+!/examples/shoot.json
+!/examples/mcp.json
+!/blog/
+!/blog/README.md
+!/blog/*/
+!/blog/*/*.md
+!/.githooks/
+!/.githooks/check.py
+!/.githooks/pre-commit
+!/.githooks/commit-msg
+!/.githooks/pre-push

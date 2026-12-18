@@ -1,0 +1,22 @@
+# HedaAI
+
+> HedaAI turns product photos into e-commerce images and listing copy. Use REST or the hosted MCP server to create an asynchronous task and retrieve its results.
+
+## Official pages
+
+- [HedaAI](https://hedaai.com/): Product overview and examples
+- [HedaAI 简体中文](https://hedaai.cn/): Simplified Chinese website
+- [Product summary](https://hedaai.com/llms.txt): Current public product information
+- [Developer index](https://hedaai.com/developers/llms.txt): API and MCP entry points
+- [API reference](https://hedaai.com/developers/api.md): Live Markdown reference
+- [Blog sitemap](https://hedaai.com/sitemap-blog.xml): Published articles by language
+
+## Repository guides
+
+- [OpenAPI](docs/openapi.json): Machine-readable REST operations and examples
+- [Overview](README.md): Language editions and seller workflow
+- [REST API](docs/api.md): Authentication, task creation, polling, webhooks, limits and errors
+- [MCP](docs/mcp.md): Remote HTTP configuration and tool calls
+- [Agent workflow](docs/agents.md): Authorization, cost checks, safe retries and task states
+- [中文接入指南](docs/zh-CN.md): Simplified Chinese integration guide
+- [Seller guides](blog/README.md): Photography tutorials and article collections

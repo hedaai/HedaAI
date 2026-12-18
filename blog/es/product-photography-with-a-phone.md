@@ -1,0 +1,90 @@
+# Fotografía de producto con el móvil: fotos profesionales en 2026
+
+[HedaAI Blog](README.md) · [Leer el artículo completo](https://hedaai.com/es/blog/product-photography-with-a-phone)
+
+No necesitas una cámara réflex para vender online: necesitas una foto limpia, nítida y bien iluminada, y tu móvil puede conseguirla. La **fotografía de producto con el móvil** ya es suficientemente buena para los listados de Amazon, Shopify y eBay, siempre que controles tres factores: enfoque, exposición y luz. Esta guía repasa los ajustes exactos, la cuadrícula, la estabilización, la configuración de iluminación y los pasos de retoque que convierten una instantánea improvisada en una foto que convierte visitas en ventas.
+
+## Configura bien la cámara de tu móvil
+
+La mayoría de las "fotos malas" no son un problema de hardware, sino de ajustes. Dedica dos minutos a esto y cada toma mejorará notablemente.
+
+### Activa la cuadrícula y usa el objetivo principal
+
+Activa la cuadrícula 3×3 en los ajustes de la cámara. Mantiene el producto nivelado y te permite colocarlo en los puntos de intersección para que no quede flotando en el centro de forma poco atractiva.
+
+Dispara siempre con el **objetivo principal 1×**, nunca con el gran angular (0,5×). El gran angular distorsiona los bordes y hace que los productos parezcan abombados o estirados. Si necesitas acercarte más, mueve el teléfono físicamente o usa el teleobjetivo 2×; no uses el zoom digital, que destruye el detalle.
+
+### Fija la resolución y el formato
+
+| Ajuste | Recomendado | Por qué importa |
+|---|---|---|
+| Resolución | La máxima disponible (12 MP o más) | Los marketplaces requieren 1600 px+ en el lado largo para el zoom |
+| Formato | JPEG o HEIC (convierte a JPEG) | Aceptado universalmente por las herramientas de subida de los vendedores |
+| Relación de aspecto | 1:1 para imágenes principales, 4:3 para detalle | El encuadre cuadrado encaja limpiamente en las cuadrículas de los listados |
+| Flash | Desactivado | El flash integrado crea sombras duras y brillos quemados |
+| HDR | Automático o desactivado | Un HDR agresivo aplana el color y da un aspecto artificial |
+
+Dispara a la máxima resolución que ofrezca tu móvil. Siempre puedes reducir el tamaño para subir, pero nunca podrás recuperar el detalle perdido.
+
+## Domina el foco y la exposición (los dos ajustes que más importan)
+
+Una foto nítida y con la exposición correcta parece profesional incluso con un fondo sencillo. Una borrosa o sobreexpuesta, nunca.
+
+### Toca para enfocar y bloquea el enfoque
+
+Toca directamente sobre tu producto en la pantalla para fijar el enfoque ahí. En iPhone y en la mayoría de cámaras Android, **mantén pulsado** hasta que aparezca 'AE/AF Lock' (o un icono de candado). Esto congela el enfoque y la exposición para que no se desplacen mientras reencuadras o disparas desde distintos ángulos — fundamental cuando quieres una serie coherente.
+
+### Arrastra para ajustar la exposición
+
+Tras tocar, aparece un pequeño sol o un deslizador junto al cuadro de enfoque. Arrástralo **ligeramente hacia abajo** para la mayoría de productos: los móviles tienden a sobreexponer, lo que convierte los fondos blancos en una mancha sin detalle y quema las luces de los objetos brillantes. Quieres un fondo que se vea luminoso pero que aún muestre un ligero gradiente, no un blanco puro quemado.
+
+### Mantén el ISO bajo y estable
+
+Si tu móvil tiene un modo Pro o manual, deja el ISO en su valor base (normalmente 50-100). Un ISO alto introduce ruido granulado que arruina el detalle en primeros planos de producto. Para compensar la menor luz, añade más iluminación o reduce la velocidad de obturación — y eso significa estabilizar el teléfono.
+
+## Estabiliza la toma: sujetar a pulso es tu enemigo
+
+La nitidez lo es todo en fotografía de producto, y la mejora más barata que puedes hacer no es un móvil mejor, sino mantenerlo inmóvil.
+
+- **Usa un mini trípode o una abrazadera para móvil.** Un trípode de sobremesa de unos 15 € elimina la microtrepidación que suaviza todas las fotos a pulso, especialmente con poca luz.
+- **Usa el temporizador de 3 segundos o el botón de volumen.** Tocar la pantalla mueve el teléfono. Un temporizador o el botón de volumen de los auriculares dispara el obturador sin tocarlo.
+- **Apóyate si no tienes trípode.** Apoya los codos en una mesa, exhala y dispara. Es una mejora real respecto a disparar con los brazos extendidos.
+
+Un móvil estabilizado a ISO base supera casi siempre a una réflex en mano con ISO alto.
+
+## Ilumina como si fuera una ventana, no una lámpara
+
+La luz es lo que separa al aficionado del profesional mucho más que la cámara. La buena noticia: la mejor fuente de luz para la fotografía de producto con el móvil es gratuita y ya la tienes.
+
+### Grande, suave y lateral
+
+Coloca tu producto junto a una **ventana grande** con luz natural brillante pero indirecta (orientación norte o una ventana con visillo). La luz grande y suave envuelve el producto y reproduce la textura, el color y la forma con fidelidad. El sol directo y duro hace lo contrario: sombras duras y luces quemadas.
+
+Ilumina desde el **lado o ligeramente desde atrás**, no de frente. La luz frontal aplana todo; la luz lateral revela la forma tridimensional que hace que un producto parezca real y tangible.
+
+### Rebota la luz con cualquier cosa blanca
+
+¿Las sombras del lado opuesto son demasiado oscuras? Coloca una hoja de papel blanco, cartón pluma o incluso una caja blanca en el lado de la sombra para rebotar la luz hacia el producto. Este 'relleno' es el único truco que hace que las fotos caseras parezcan de estudio. Para una guía más detallada sobre disposiciones de luz suave, consulta nuestra [guía de iluminación en casa](product-photography-lighting-setup-at-home.md).
+
+### Mantén la luz consistente
+
+Evita mezclar luz natural con bombillas interiores cálidas: el producto coge un feo dominante de color naranja y azul que es difícil de corregir. Elige una sola fuente de luz, apaga las demás y ajusta el balance de blancos para que coincida.
+
+## Fondo y retoque
+
+Una vez que la toma es nítida y está bien iluminada, el fondo y el postprocesado determinan si parece 'lista para el listado'.
+
+### Dispara sobre una superficie limpia y sencilla
+
+Para la [fotografía de producto con fondo blanco](https://hedaai.com/es/blog/white-background-product-photography), un rollo de papel de cartón blanco curvado hacia la pared (un 'barrido' o 'croma') elimina la línea del horizonte y te da ese aspecto de estudio sin costuras. ¿Sin barrido? Una pared y una mesa blancas y limpias, o una superficie gris neutra, también se editan bien después.
+
+### Edita para el color y la coherencia, no para los efectos
+
+Un retoque ligero y honesto convierte una foto de móvil en algo profesional:
+
+- **Endereza y encuadra** para que el producto ocupe el 80-90% del fotograma
+- **Ajusta la exposición y el balance de blancos** para que los blancos sean blancos y el color sea fiel a la realidad
+- **Sube ligeramente las sombras** para recuperar detalle sin que quede plano
+- **Elimina el polvo, las huellas y los reflejos no deseados**
+
+No retoques en exceso. Los compradores que reciben un producto que no se parece nada a la foto dejan devoluciones y malas reseñas. La precisión supera al embellecimiento.
