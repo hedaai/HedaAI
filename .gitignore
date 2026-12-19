@@ -21,3 +21,10 @@
 !/.githooks/pre-commit
 !/.githooks/commit-msg
 !/.githooks/pre-push
+!/guides/
+!/guides/README.md
+!/guides/*/
+!/guides/*/*.md
+!/wiki/
+!/wiki/Home.md
+!/wiki/_Sidebar.md

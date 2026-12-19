@@ -1,18 +1,38 @@
-# HedaAI · Fotografia de produto e textos com IA
+# HedaAI · Geração de imagens com IA para quem vende online
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Nederlands](README.nl.md) · **Português**
 
-Transforme fotos de celular em uma galeria para Amazon, Shopify ou eBay. A HedaAI cria a imagem principal com fundo branco, cenas de uso, fotos de detalhes e banners A+. Você também recebe título, destaques e descrição no idioma do seu mercado.
+Crie um conjunto completo de imagens profissionais a partir das fotos do celular.
 
-**[Experimente a HedaAI · hedaai.com ↗](https://hedaai.com/)** · [Documentação em inglês](https://hedaai.com/developers)
+**US$ 1 por pacote padrão · prévia grátis · sem assinatura**
 
-[![Brincos em destaque e em uma modelo, além de fotos de perfume](https://hedaai.com/og-image-v3.png)](https://hedaai.com/)
+Até US$ 2 de crédito para novos usuários · 12 imagens e textos em cerca de 10 minutos · 10 retoques gratuitos por pacote
 
-## Da foto à página do produto
+**[Envie uma foto e teste grátis ↗](https://hedaai.com/)** · [Ver exemplos](https://hedaai.com/examples) · [hedaai.com](https://hedaai.com/)
 
-1. **Fotografe o produto.** Uma foto nítida já permite começar. Para um copo térmico, inclua fotos da tampa e do acabamento.
-2. **Escolha o mercado, o idioma e as imagens.** Por padrão, a API gera oito imagens de galeria e quatro banners A+. Também é possível pedir uma única foto de detalhe.
-3. **Confira antes de publicar.** Compare a cor, o logotipo, as medidas e os dados da descrição com o produto real. Retoque uma área ou crie uma versão em outro idioma.
+[![Crie um conjunto completo de imagens profissionais a partir das fotos do celular.](https://images.hedaai.com/demo/home/v2/hero/reel-16x9.jpg)](https://hedaai.com/examples)
+
+O pacote padrão inclui **8 imagens de galeria, 4 banners A+ e os textos do anúncio**. Uma foto nítida basta para começar. Inclua outros ângulos, medidas e especificações para mostrar os detalhes.
+
+As prévias têm marca-d’água. O primeiro pagamento remove a marca e libera os downloads em 2K. O preço dos pacotes personalizados depende do número de imagens.
+
+**Plataformas de venda**
+
+Amazon · TEMU · SHEIN · TikTok Shop · Shopify · eBay · Walmart · Wayfair
+
+## Retoque apenas a área selecionada
+
+No navegador do computador, marque a área da foto e descreva a alteração. Você também pode remover o fundo, editar textos e adicionar medidas.
+
+| Antes | Depois |
+| --- | --- |
+| ![Antes](https://images.hedaai.com/demo/home/v1/editor-en.jpg) | ![Depois](https://images.hedaai.com/demo/home/v2/editor/editor-after-en.jpg) |
+
+## [Guias em inglês](guides/en/README.md)
+
+[Quick start: your first image kit](guides/en/quick-start.md) · [Review, download and unlock your images](guides/en/results.md) · [How pricing works](guides/en/pricing.md)
+
+[Guias em inglês ↗](https://hedaai.com/help) · [Fale conosco](https://hedaai.com/contact) · [Documentação em inglês](https://hedaai.com/developers)
 
 ## Guias e integrações
 

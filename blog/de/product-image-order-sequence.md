@@ -1,6 +1,10 @@
 # Produktbild-Reihenfolge: Die Galerie-Sequenz, die wirklich konvertiert (2026)
 
-[HedaAI Blog](README.md) · [Ganzen Artikel lesen](https://hedaai.com/de/blog/product-image-order-sequence)
+[HedaAI Blog](README.md) · Listing-Optimierung · 2026-07-21 · [Originalartikel](https://hedaai.com/de/blog/product-image-order-sequence)
+
+[English](../en/product-image-order-sequence.md) · [简体中文](../zh/product-image-order-sequence.md) · **Deutsch** · [Español](../es/product-image-order-sequence.md) · [Français](../fr/product-image-order-sequence.md) · [Italiano](../it/product-image-order-sequence.md) · [Nederlands](../nl/product-image-order-sequence.md) · [Português](../pt/product-image-order-sequence.md)
+
+> Bei [HedaAI](https://hedaai.com/) kostet das Standardset mit 12 Bildern und Produkttexten 1 USD. Neue Nutzer erhalten je nach Berechtigung bis zu 2 USD Startguthaben. Der Preis individueller Sets hängt von der Bildanzahl ab.
 
 Die **Produktbild-Reihenfolge**, die du wählst, entscheidet, was Käufer in den ersten drei Sekunden sehen - und auf dem Smartphone ist diese Reihenfolge das gesamte Listing. Die meisten Seller konzentrieren sich auf das Hauptbild und laden den Rest in beliebiger Reihenfolge hoch, in der die Bilder exportiert wurden. Das kostet bares Geld. Dieser Leitfaden gibt dir eine Slot-für-Slot-Sequenz, die den Klick holt, schnell Vertrauen aufbaut und Einwände genau in der Reihenfolge beantwortet, in der Käufer sie tatsächlich haben.
 
@@ -14,7 +18,7 @@ Es gibt drei Gründe, warum die Reihenfolge wichtiger ist als die bloße Bildanz
 - **Käufer haben eine feste Fragenreihenfolge.** "Was ist das?" → "Wie sieht es von allen Seiten aus?" → "Wie groß ist es?" → "Ist die Qualität gut?" → "Passt es zu meinem Leben?" Richte deine Bilder danach aus, und du beseitigst Reibung genau dort, wo sie entsteht.
 - **Smartphones zeigen vor dem Fold weniger Bilder.** Auf den meisten Marktplätzen sieht ein Smartphone-Nutzer 1 Bild plus einen Streifen des nächsten. Die Reihenfolge, die du wählst, ist buchstäblich das, was mehr als 70 % deines Traffics zuerst sieht.
 
-Wenn du noch überlegst, wie viele Slots du füllen sollst, lies zuerst [wie viele Produktbilder du brauchst](https://hedaai.com/de/blog/how-many-product-images-do-you-need) und komme dann hierher zurück, um sie zu sequenzieren.
+Wenn du noch überlegst, wie viele Slots du füllen sollst, lies zuerst [wie viele Produktbilder du brauchst](how-many-product-images-do-you-need.md) und komme dann hierher zurück, um sie zu sequenzieren.
 
 ## Die empfohlene Produktbild-Reihenfolge, Slot für Slot
 
@@ -68,4 +72,34 @@ Eine Reihenfolge ist eine Hypothese, kein Gesetz. Die beste Sequenz hängt von d
 
 Lasse jede Variante lange genug laufen, um das tägliche Rauschen herauszufiltern - plane einige Hundert Sitzungen pro Version ein, bevor du der Zahl vertraust. Beobachte die **Conversion-Rate** und, wo die Plattform es anzeigt, die Galerie-Interaktion oder die Scroll-Tiefe bei Bildern. Halte alle anderen Listing-Elemente konstant: Wenn du in derselben Woche Titel und Bildsequenz änderst, hast du nichts gelernt. Führe ein einfaches Protokoll darüber, was du getestet hast und was sich verändert hat.
 
-Mehr dazu, welche Bilder überhaupt einen Slot verdienen, findest du in [den Produktbildern, die konvertieren](https://hedaai.com/de/blog/product-images-that-convert) und den [häufigen Produktfoto-Fehlern, die den Umsatz killen](https://hedaai.com/de/blog/common-product-photo-mistakes-that-kill-sales).
+Mehr dazu, welche Bilder überhaupt einen Slot verdienen, findest du in [den Produktbildern, die konvertieren](product-images-that-convert.md) und den [häufigen Produktfoto-Fehlern, die den Umsatz killen](common-product-photo-mistakes-that-kill-sales.md).
+
+## Die vollständige Sequenz ohne Fotostudio erstellen
+
+Das Schwierige an einer guten Bildreihenfolge ist nicht die Entscheidung für die Sequenz - es ist, alle sieben Bilder überhaupt zu haben. Die meisten Seller haben ein anständiges Produktfoto und sonst nichts, versenden also zwei Bilder und überspringen die Slots, die tatsächlich konvertieren.
+
+[HedaAI](https://hedaai.com/) schließt diese Lücke. Lade deine vorhandenen Produktfotos hoch - ein einziges reicht, mehrere Winkel liefern aber bessere Ergebnisse - und es generiert ein vollständiges Set von 12 professionellen E-Commerce-Bildern: 8 Hauptbilder und Galerieaufnahmen plus 4 A+-Banner-Bilder, zusammen mit dem Listing-Text. Das reicht aus, um jeden Slot in der obigen Tabelle zu füllen: ein sauberes Hauptbild auf weißem Hintergrund, Lifestyle-Szenen und Infografiken - ganz ohne Fotostudio.
+
+Es kostet $1.00 pro Produkt, und neue Accounts erhalten bis zu 2 USD an kostenlosen Credits - ungefähr zwei Produkte gratis -, damit du eine vollständige Sequenz testen kannst, bevor du irgendetwas bezahlst. Dein erster Durchlauf ist eine Vorschau mit Wasserzeichen; die erste Zahlung entfernt die Wasserzeichen und schaltet 2K-HD-Downloads zum Hochladen frei. Sieh dir [echte Vorher-Nachher-Beispiele](https://hedaai.com/examples) an oder schau dir [die einfache Preisgestaltung](https://hedaai.com/) an, um deine Galerie sofort in der richtigen Reihenfolge zu füllen.
+
+## Das Fazit
+
+Eine großartige Galerie ist kein Haufen Bilder - sie ist ein Argument in geordneter Reihenfolge: Den Klick gewinnen, die Wahl bestätigen, die Größe klären, Qualität beweisen, das Leben zeigen, Features verkaufen, Erwartungen setzen. Starte mit deinen stärksten Bildern, baue für das Smartphone und lass A/B-Tests die Sequenz im Laufe der Zeit verfeinern. Die Bilder zählen - aber die Reihenfolge ist es, die aus einem Besucher einen Käufer macht.
+
+## Frequently asked questions
+
+### In welcher Reihenfolge sollten Produktbilder angezeigt werden?
+
+Beginne mit einem sauberen Hauptbild auf weißem Hintergrund, dann ein Hero-Winkel, eine Größenaufnahme, ein Detail-Nahbild, eine Lifestyle-Szene, eine Infografik und zuletzt die Verpackung. Diese Sequenz beantwortet Käuferfragen genau in der Reihenfolge, in der sie entstehen.
+
+### Welches Produktbild sollte an zweiter Stelle stehen?
+
+Dein überzeugendster Nicht-Hauptbild-Shot - meist dein bester Hero-Winkel oder ein Lifestyle-Bild. Slot 2 bekommt nach dem Hauptbild die meiste Aufmerksamkeit, besonders auf dem Handy, und sollte die Kaufentscheidung schnell bestätigen.
+
+### Beeinflusst die Reihenfolge der Produktbilder die Conversion-Rate?
+
+Ja. Käufer wischen schnell durch Galerien und verlassen sie rasch wieder. Starke Bilder früh zu platzieren und Größen- sowie Detailaufnahmen weit oben zu zeigen, beseitigt Hindernisse schneller. Front-Loading des Mehrwerts steigert die Conversion - besonders auf dem Smartphone.
+
+### Wie teste ich meine Produktbild-Sequenz per A/B-Test?
+
+Ändere jeweils nur eine Variable - tausche z. B. das Bild in Slot 2 aus - und lasse jede Version einige Hundert Sitzungen laufen, bevor du die Conversion-Rate auswertest. Halte alle anderen Listing-Elemente konstant, damit das Ergebnis aussagekräftig bleibt.

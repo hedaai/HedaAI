@@ -1,6 +1,10 @@
 # Fotografia di Prodotto con lo Smartphone: Scatti Professionali nel 2026
 
-[HedaAI Blog](README.md) · [Leggi l’articolo completo](https://hedaai.com/it/blog/product-photography-with-a-phone)
+[HedaAI Blog](README.md) · Fotografia di Prodotto · 2026-02-18 · [Articolo originale](https://hedaai.com/it/blog/product-photography-with-a-phone)
+
+[English](../en/product-photography-with-a-phone.md) · [简体中文](../zh/product-photography-with-a-phone.md) · [Deutsch](../de/product-photography-with-a-phone.md) · [Español](../es/product-photography-with-a-phone.md) · [Français](../fr/product-photography-with-a-phone.md) · **Italiano** · [Nederlands](../nl/product-photography-with-a-phone.md) · [Português](../pt/product-photography-with-a-phone.md)
+
+> Su [HedaAI](https://hedaai.com/) il set standard di 12 immagini con testi costa 1 USD. I nuovi utenti idonei ricevono fino a 2 USD di credito. Il prezzo dei set personalizzati dipende dal numero di immagini.
 
 Non hai bisogno di una reflex per vendere online — ti serve una foto nitida, pulita e ben illuminata, e il tuo smartphone può fornirtela. La **fotografia di prodotto con lo smartphone** è ormai all'altezza delle inserzioni su Amazon, Shopify ed eBay, a patto di controllare tre elementi: messa a fuoco, esposizione e luce. Questa guida percorre le impostazioni esatte, la griglia, la stabilizzazione, il setup luci e i passaggi di ritocco che trasformano uno scatto improvvisato in una foto che converte.
 
@@ -76,7 +80,7 @@ Una volta che lo scatto è nitido e ben illuminato, lo sfondo e il post-processi
 
 ### Scatta su una superficie pulita e semplice
 
-Per la [fotografia prodotto su sfondo bianco](https://hedaai.com/it/blog/white-background-product-photography), un rotolo di carta bianca da poster curvato lungo la parete (un "sweep") elimina la linea dell'orizzonte e ti dà quel look da studio senza soluzione di continuità. Senza sweep? Una parete bianca pulita con un tavolo, o una superficie grigio neutro, si modificano entrambe bene in post-produzione.
+Per la [fotografia prodotto su sfondo bianco](white-background-product-photography.md), un rotolo di carta bianca da poster curvato lungo la parete (un "sweep") elimina la linea dell'orizzonte e ti dà quel look da studio senza soluzione di continuità. Senza sweep? Una parete bianca pulita con un tavolo, o una superficie grigio neutro, si modificano entrambe bene in post-produzione.
 
 ### Ritocca per colore e coerenza, non per effetti
 
@@ -88,3 +92,29 @@ Un ritocco leggero e onesto valorizza uno scatto da smartphone:
 - **Rimuovi polvere, impronte digitali e riflessi indesiderati**
 
 Non esagerare con il ritocco. Gli acquirenti che ricevono un prodotto molto diverso dalla foto lasciano resi e recensioni negative. L'accuratezza batte la bellezza artificiale.
+
+## Trasforma una foto da smartphone in un set completo di immagini
+
+Ecco la realtà: una singola foto nitida da smartphone è un ottimo punto di partenza, ma un'inserzione richiede uno *stack* completo — un'immagine principale pulita, scene lifestyle, scatti di dettaglio e banner A+. Rifotografare tutto questo è il punto in cui la fotografia di prodotto fai-da-te diventa lenta.
+
+È esattamente qui che entra in gioco [HedaAI](https://hedaai.com/). Carichi le tue foto da smartphone — una è sufficiente, anche se qualche angolazione diversa dà risultati migliori — e il sistema genera un set completo di **12 immagini e-commerce professionali** (8 immagini principali e di galleria più 4 banner A+) insieme ai testi dell'inserzione. È particolarmente efficace in ciò che è difficile fare a mano con il telefono: immagini principali su sfondo bianco puro, scene lifestyle e infografiche — senza bisogno di uno studio fotografico.
+
+Costa **$1,00 per prodotto** e i nuovi account ricevono **fino a 2 USD di crediti gratuiti** (circa due prodotti gratuiti) per provarlo. Una prova gratuita ti fornisce un'anteprima con filigrana per valutare la qualità prima di procedere; il primo pagamento rimuove le filigrane e sblocca i download HD in 2K. Guarda [esempi reali prima e dopo](https://hedaai.com/examples) o consulta i [dettagli sui prezzi](https://hedaai.com/) per confrontarlo con una giornata di riprese e ritocchi fai-da-te. Migliore è la foto di input dallo smartphone — nitida, ben illuminata, colori fedeli — migliore sarà il set generato, quindi le impostazioni descritte sopra continuano a valere.
+
+## Il punto chiave
+
+La fotografia di prodotto dall'aspetto professionale con lo smartphone si riduce ai fondamentali, non all'attrezzatura: scatta con l'obiettivo principale 1× con la griglia attiva, tocca per bloccare messa a fuoco ed esposizione (e abbassa leggermente l'esposizione), stabilizza su un piccolo treppiede con il timer, illumina da una grande finestra con un pannello riflettente bianco, e rifinisci con un ritocco leggero e onesto. Ottieni uno scatto pulito e preciso, poi puoi ripetere la ricetta per ogni angolazione — oppure caricare quella singola foto in uno strumento AI e lasciare che costruisca il resto del set per te.
+
+## Frequently asked questions
+
+### Si possono scattare foto di prodotto professionali con il telefono?
+
+Sì. Uno smartphone moderno ha risoluzione e gamma dinamica più che sufficienti per le foto di prodotto sui marketplace. La chiave è una luce morbida e uniforme e uno sfondo pulito, non la fotocamera.
+
+### Quali impostazioni della fotocamera sono migliori per le foto di prodotto?
+
+Usa l'obiettivo posteriore principale (1x), blocca messa a fuoco ed esposizione tenendo premuto, attiva la griglia ed evita lo zoom digitale. Scatta alla massima risoluzione e con buona luce invece di affidarti alla modalità notturna.
+
+### Come ottengo uno sfondo bianco pulito con il telefono?
+
+Scatta davanti a un foglio di carta bianca curvato dietro il prodotto vicino a una finestra grande, poi uniforma lo sfondo in un editor, oppure usa uno strumento di IA per applicare uno sfondo bianco puro.

@@ -1,6 +1,10 @@
 # Illuminazione per Fotografia di Prodotto a Casa (Fai da Te Economico)
 
-[HedaAI Blog](README.md) · [Leggi l’articolo completo](https://hedaai.com/it/blog/product-photography-lighting-setup-at-home)
+[HedaAI Blog](README.md) · Fotografia di Prodotto · 2026-02-11 · [Articolo originale](https://hedaai.com/it/blog/product-photography-lighting-setup-at-home)
+
+[English](../en/product-photography-lighting-setup-at-home.md) · [简体中文](../zh/product-photography-lighting-setup-at-home.md) · [Deutsch](../de/product-photography-lighting-setup-at-home.md) · [Español](../es/product-photography-lighting-setup-at-home.md) · [Français](../fr/product-photography-lighting-setup-at-home.md) · **Italiano** · [Nederlands](../nl/product-photography-lighting-setup-at-home.md) · [Português](../pt/product-photography-lighting-setup-at-home.md)
+
+> Su [HedaAI](https://hedaai.com/) il set standard di 12 immagini con testi costa 1 USD. I nuovi utenti idonei ricevono fino a 2 USD di credito. Il prezzo dei set personalizzati dipende dal numero di immagini.
 
 Un buon **setup di illuminazione per la fotografia di prodotto** fa la differenza tra una foto che sembra scattata di fretta con il telefono e una che sembra appartenere a un annuncio professionale a pagamento. La buona notizia: non serve uno studio né un kit strobo da migliaia di euro. Con una finestra, un paio di lampade economiche e del cartone bianco, puoi ottenere foto di prodotto pulite e professionali direttamente a casa tua, già oggi pomeriggio.
 
@@ -69,7 +73,7 @@ Mantieni la luce di riempimento più debole di quella chiave. Due luci di pari i
 
 ### Ottenere uno sfondo bianco perfetto
 
-Per le immagini principali su sfondo bianco puro — fondamentali per Amazon e Shopify — illumina lo **sfondo separatamente** rispetto al prodotto, oppure allontana abbastanza il prodotto in modo che la luce chiave scada naturalmente sullo sfondo. Una guida dedicata alla [fotografia di prodotto su sfondo bianco](https://hedaai.com/it/blog/white-background-product-photography) copre in dettaglio il fondo continuo, l'esposizione e la pulizia dell'immagine — è lo scatto con il ROI più alto per gli annunci su Amazon e Shopify.
+Per le immagini principali su sfondo bianco puro — fondamentali per Amazon e Shopify — illumina lo **sfondo separatamente** rispetto al prodotto, oppure allontana abbastanza il prodotto in modo che la luce chiave scada naturalmente sullo sfondo. Una guida dedicata alla [fotografia di prodotto su sfondo bianco](white-background-product-photography.md) copre in dettaglio il fondo continuo, l'esposizione e la pulizia dell'immagine — è lo scatto con il ROI più alto per gli annunci su Amazon e Shopify.
 
 ## Elimina ombre dure e dominanti di colore
 
@@ -90,3 +94,33 @@ Una dominante di colore si presenta quando la foto appare gialla, bluastra o ver
 - **Usa lampadine da 5000-5600K** (daylight). Evita di mescolare LED daylight con lampadine domestiche "bianco caldo".
 - **Imposta il bilanciamento del bianco.** Sullo smartphone, tieni premuto per bloccare esposizione e messa a fuoco, poi regola la tonalità nell'editor. Su una fotocamera, imposta un bilanciamento del bianco personalizzato su un foglio di carta bianca.
 - **Scatta un riferimento.** Fotografa un cartoncino bianco o grigio nella stessa luce prima di iniziare; usalo come punto neutro durante la post-produzione. Questa singola abitudine risolve il 90% dei problemi di dominante.
+
+## Quando preferisci saltare il setup di illuminazione
+
+A volte non hai voglia di costruire nessun setup — hai il prodotto in mano, una buona luce diurna e una scadenza. È esattamente il vuoto che [HedaAI](https://hedaai.com/) colma.
+
+Carichi le tue foto prodotto esistenti — ne basta una, anche se più angolazioni danno risultati migliori — e HedaAI le trasforma in un set completo di **12 immagini e-commerce professionali** (8 immagini principali e da galleria più 4 banner A+) insieme al testo dell'annuncio. Eccelle negli scatti più difficili da ottenere a casa: immagini principali su sfondo bianco puro, scene di lifestyle e infografiche — senza bisogno di uno studio. Una prima elaborazione produce un'anteprima con filigrana per valutare il risultato; il primo pagamento rimuove le filigrane e sblocca i download in 2K HD, a **$1,00 per prodotto** (i nuovi account ricevono **fino a 2 USD di crediti gratuiti**, circa due prodotti gratis).
+
+Non è un sostituto per capire la luce — una foto sorgente nitida e onesta aiuta sempre. Ma se il tuo kit a due luci è ancora in spedizione, puoi vedere output reali nella [galleria esempi](https://hedaai.com/examples) e controllare i [prezzi](https://hedaai.com/) prima di passare una serata ad attaccare polistirolo con lo scotch. Per quanto riguarda le foto sorgente, la nostra guida su [come scattare foto prodotto che vendono](how-to-take-product-photos-that-sell.md) si abbina perfettamente a tutto ciò che hai letto sopra.
+
+## Il punto chiave
+
+Un setup di illuminazione professionale per la fotografia di prodotto a casa si riduce a un'idea: ottenere una luce morbida e grande e controllare la sua ombra. Inizia con una finestra e un pannello riflettente da 1 euro; passa a un kit a due luci da 60-80 $ quando hai bisogno di costanza di notte e su decine di SKU. Diffondi per ammorbidire le ombre, usa una sola temperatura di colore per eliminare le dominanti e scatta un riferimento bianco per velocizzare la post-produzione. Padroneggia tutto questo, e i tuoi annunci smetteranno di sembrare istantanee e inizieranno a sembrare foto che convertono.
+
+## Frequently asked questions
+
+### Di quali luci ho bisogno per fotografare prodotti a casa?
+
+Ti serve una luce morbida e diffusa. L'opzione più economica è una finestra luminosa esposta a nord più un pannello bianco in polistirolo per riflettere la luce. Un piccolo kit a due luci con softbox e lampadine daylight 5000-5600K ti dà pieno controllo per circa 60-80 dollari.
+
+### Come elimino le ombre dure nelle foto di prodotto?
+
+Diffondi la sorgente luminosa e rendila più grande rispetto al prodotto. Scatta attraverso una tenda bianca semitrasparente o una tendina da doccia, poi posiziona un pannello bianco sul lato in ombra per riflettere la luce e schiarire l'ombra. Più la luce è vicina e grande, più l'ombra sarà morbida.
+
+### Perché le mie foto prodotto risultano gialle o bluastre?
+
+È una dominante di colore causata dalla mescolanza di temperature di colore diverse. Spegni le lampade della stanza per avere una sola sorgente luminosa, usa lampadine da 5000-5600K, imposta un bilanciamento del bianco personalizzato sulla fotocamera o toccalo sullo schermo dello smartphone, e scatta un riferimento su carta bianca o grigia da usare in post-produzione.
+
+### Si può fare fotografia di prodotto professionale con una sola finestra?
+
+Sì. Una finestra grande fornisce una luce gratuita, morbida e direzionale. Diffondila con una tenda semitrasparente, riempila dal lato in ombra con un pannello bianco riflettente e scatta a metà giornata con cielo coperto per un risultato uniforme. Molte foto da catalogo vengono illuminate esattamente così.

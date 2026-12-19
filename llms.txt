@@ -19,4 +19,6 @@
 - [MCP](docs/mcp.md): Remote HTTP configuration and tool calls
 - [Agent workflow](docs/agents.md): Authorization, cost checks, safe retries and task states
 - [中文接入指南](docs/zh-CN.md): Simplified Chinese integration guide
-- [Seller guides](blog/README.md): Photography tutorials and article collections
+- [Product guides](guides/README.md): Step-by-step instructions in eight languages
+- [Blog](blog/README.md): Articles and FAQs in eight languages
+- [Handbook](wiki/Home.md): Seller and developer workflows

@@ -1,6 +1,10 @@
 # Iluminación para fotografía de producto en casa (DIY económico)
 
-[HedaAI Blog](README.md) · [Leer el artículo completo](https://hedaai.com/es/blog/product-photography-lighting-setup-at-home)
+[HedaAI Blog](README.md) · Fotografía de producto · 2026-02-12 · [Artículo original](https://hedaai.com/es/blog/product-photography-lighting-setup-at-home)
+
+[English](../en/product-photography-lighting-setup-at-home.md) · [简体中文](../zh/product-photography-lighting-setup-at-home.md) · [Deutsch](../de/product-photography-lighting-setup-at-home.md) · **Español** · [Français](../fr/product-photography-lighting-setup-at-home.md) · [Italiano](../it/product-photography-lighting-setup-at-home.md) · [Nederlands](../nl/product-photography-lighting-setup-at-home.md) · [Português](../pt/product-photography-lighting-setup-at-home.md)
+
+> En [HedaAI](https://hedaai.com/), el paquete estándar de 12 imágenes y textos cuesta 1 USD. Los nuevos usuarios que cumplan los requisitos reciben hasta 2 USD de saldo. El precio de un paquete personalizado depende de la cantidad de imágenes.
 
 Una buena **iluminación para fotografía de producto** marca la diferencia entre una foto que parece una captura de móvil y una que parece pertenecer a un anuncio profesional. La buena noticia: no necesitas un estudio ni un kit de flashes de cuatro cifras. Con una ventana, un par de lámparas económicas y cartulina blanca, puedes conseguir fotos de producto limpias en casa esta misma tarde.
 
@@ -69,7 +73,7 @@ Mantén el relleno más débil que el foco principal. Dos focos de igual intensi
 
 ### Cómo conseguir un fondo blanco limpio
 
-Para las imágenes principales con fondo blanco puro, ilumina el **fondo por separado** del producto, o aleja suficientemente el producto hacia adelante para que el foco principal caiga de forma natural antes del fondo. Una guía específica sobre [fotografía de producto con fondo blanco](https://hedaai.com/es/blog/white-background-product-photography) cubre el fondo continuo, la exposición y el retoque en profundidad — es la foto con mayor ROI para los listings de Amazon y Shopify.
+Para las imágenes principales con fondo blanco puro, ilumina el **fondo por separado** del producto, o aleja suficientemente el producto hacia adelante para que el foco principal caiga de forma natural antes del fondo. Una guía específica sobre [fotografía de producto con fondo blanco](white-background-product-photography.md) cubre el fondo continuo, la exposición y el retoque en profundidad — es la foto con mayor ROI para los listings de Amazon y Shopify.
 
 ## Elimina las sombras duras y las dominantes de color
 
@@ -90,3 +94,33 @@ Una dominante de color aparece cuando tu foto parece amarilla, azul o verdosa �
 - **Iguala tus bombillas a 5000-5600 K** (luz de día). Evita mezclar LEDs de luz de día con bombillas domésticas de 'blanco cálido'.
 - **Ajusta el balance de blancos.** En el móvil, mantén pulsado para bloquear exposición/enfoque y luego ajusta la calidez en tu editor. En una cámara, dispara un balance de blancos personalizado con una hoja de papel blanco.
 - **Fotografía una referencia.** Haz una foto a una cartulina blanca o gris bajo la misma luz antes de empezar; úsala como punto neutro al editar. Este sencillo hábito resuelve el 90% de los problemas de dominante.
+
+## Cuando prefieres saltarte el montaje de iluminación por completo
+
+A veces no quieres montar ningún equipo — tienes el producto en mano, algo de luz natural y un plazo de entrega. Eso es exactamente el hueco que cubre [HedaAI](https://hedaai.com/).
+
+Sube tus fotos de producto existentes — con una basta, aunque varios ángulos dan mejores resultados — y HedaAI las convierte en un conjunto completo de **12 imágenes profesionales de e-commerce** (8 imágenes principales y de galería más 4 imágenes de banner A+) junto con el texto del listing. Es especialmente potente en las fotos más difíciles de iluminar en casa: imágenes principales con fondo blanco puro, escenas de estilo de vida e infografías — sin necesidad de estudio. Una prueba gratuita genera una vista previa con marca de agua para que puedas valorar el resultado, y el primer pago elimina las marcas de agua y desbloquea descargas en HD a 2K, a **$1.00 por producto** (las cuentas nuevas reciben **hasta 2 USD en créditos gratuitos**, aproximadamente dos productos gratis).
+
+No sustituye entender la luz — una foto de origen nítida y honesta siempre ayuda. Pero si tu kit de dos focos aún está en camino, puedes ver resultados reales en la [galería de ejemplos](https://hedaai.com/examples) y consultar los [precios](https://hedaai.com/) antes de pasar una tarde pegando cartón. Para las propias fotos de origen, nuestra guía sobre [cómo hacer fotos de producto que vendan](how-to-take-product-photos-that-sell.md) complementa perfectamente todo lo anterior.
+
+## La conclusión
+
+Una iluminación profesional para fotografía de producto en casa se reduce a una idea: consigue una luz suave y grande y controla su sombra. Empieza con una ventana y una cartulina de 1 $; da el salto a un kit de dos focos de 60-80 $ cuando necesites consistencia de noche y para decenas de referencias. Difumina para suavizar sombras, usa una sola temperatura de color para eliminar dominantes, y fotografía una referencia blanca para que la edición sea rápida. Domina eso y tus listings dejarán de parecer capturas de móvil y empezarán a parecer que convierten.
+
+## Frequently asked questions
+
+### ¿Qué iluminación necesito para fotografía de producto en casa?
+
+Necesitas luz suave y difusa. La opción más económica es una ventana orientada al norte con buena luminosidad y una cartulina blanca para rebotar la luz. Un kit de dos focos pequeños con softboxes y bombillas de 5000-5600 K de luz de día te da control total por unos 60-80 $.
+
+### ¿Cómo elimino las sombras duras en las fotos de producto?
+
+Difumina la fuente de luz y hazla más grande en relación con el producto. Dispara a través de una tela blanca traslúcida o una cortina de ducha, y coloca una cartulina blanca en el lado de la sombra para rebotar la luz y suavizarla. Cuanto más grande y cercana sea la fuente, más suave será la sombra.
+
+### ¿Por qué mis fotos de producto salen amarillas o azuladas?
+
+Es una dominante de color causada por mezclar temperaturas de luz. Apaga las lámparas de la habitación para tener una sola fuente de luz, usa bombillas de 5000-5600 K, ajusta el balance de blancos personalizado en tu cámara o toca la pantalla del móvil para calibrarlo, y fotografía una tarjeta gris o papel blanco de referencia para corregir en edición.
+
+### ¿Puedo hacer fotografía de producto profesional solo con una ventana?
+
+Sí. Una ventana grande proporciona luz suave, gratuita y direccional. Difumínala con una cortina traslúcida, rellena el lado de la sombra con una cartulina blanca de rebote y dispara a mediodía con cielo nublado para obtener el resultado más uniforme. Muchas fotos de catálogo se iluminan exactamente así.

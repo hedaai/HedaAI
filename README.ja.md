@@ -1,18 +1,40 @@
-# HedaAI · AI 商品撮影と商品説明文の作成
+# HedaAI · EC事業者のためのAI画像生成システム
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **日本語** · [한국어](README.ko.md) · [Nederlands](README.nl.md) · [Português](README.pt.md)
 
-スマートフォンで撮影した写真から、Amazon、Shopify、eBay 向けの商品画像を作成できます。白背景のメイン画像、使用シーン、細部のアップ、A+ バナーに加え、販売先の言語で商品名、特徴、説明文も作成します。
+スマホ写真だけで、ECデザイナー品質の商品画像セットを生成
 
-**[HedaAI を試す ↗](https://hedaai.com/ja)** · [hedaai.com](https://hedaai.com/) · [開発者向けドキュメント](https://hedaai.com/ja/developers)
+**フルセット生成 $1 · まず無料でプレビュー、気に入ったら購入 · サブスク不要**
 
-[![イヤリングの着用例と拡大写真、香水のイメージ写真](https://hedaai.com/og-image-v3.png)](https://hedaai.com/ja)
+新規ユーザーに最大 $2 の無料残高 · 約 10 分で画像 12 枚と商品説明文が完成 · 1 セットにつき 10 回まで無料で修正
 
-## タンブラーの写真から商品ページを作る例
+**[商品写真をアップロードして無料で試す ↗](https://hedaai.com/ja)** · [作例を見る](https://hedaai.com/ja/examples) · [hedaai.com](https://hedaai.com/ja)
 
-1. **商品を撮影します。** 鮮明な写真が 1 枚あれば始められます。ふたと表面の質感がわかる写真もあると、仕上がりを確認しやすくなります。
-2. **販売先、言語、画像の種類を選びます。** API の初期設定では商品画像 8 枚と A+ バナー 4 枚を作成します。ふたのアップだけを 1 枚作ることもできます。
-3. **公開前に確認します。** 色、ロゴ、寸法、説明文を実物と照合します。エディターで部分修正したり、別の言語版を作成したりできます。
+[![例：出品者がスマホで撮った商品写真と、それをもとに HedaAI が作ったメイン画像と A+ バナーの一式](https://images.hedaai.com/demo/home/v2/hero/reel-16x9.jpg)](https://hedaai.com/ja/examples)
+
+標準セットには**商品画像 8 枚、A+ バナー 4 枚、商品説明文**が含まれます。鮮明な写真 1 枚から始められます。別の角度の写真や寸法、仕様も追加すると、細部を確認しやすくなります。
+
+プレビューには透かしが入ります。初回のお支払い後に透かしが消え、2K 画像をダウンロードできます。カスタムセットの料金は画像の枚数によって変わります。
+
+**対応プラットフォーム**
+
+Amazon · TEMU · SHEIN · TikTok Shop · Shopify · eBay · Walmart · Wayfair
+
+## 気になるところは、囲んでひと言で直せます
+
+1 セットにつき 10 回まで無料で修正できます。直したい部分を枠で囲み、ひと言で指示するだけ。枠の外はそのまま残ります。エディターはパソコンのブラウザでご利用ください。
+
+| 修正前 | 修正後 |
+| --- | --- |
+| ![修正前](https://images.hedaai.com/demo/home/v1/editor-ja.jpg) | ![修正後](https://images.hedaai.com/demo/home/v2/editor/editor-after-ja.jpg) |
+
+不要な物を消す · 画像内の文字を修正 · 背景を削除 · 比率を変えて拡張 · 文字・寸法を追加 · 各プラットフォームのサイズで書き出し
+
+## [使い方ガイド](guides/ja/README.md)
+
+[クイックスタート：はじめての画像セット](guides/ja/quick-start.md) · [画像の確認・ダウンロード・ウォーターマーク解除](guides/ja/results.md) · [料金のしくみ](guides/ja/pricing.md)
+
+[使い方ガイド ↗](https://hedaai.com/ja/help) · [お問い合わせ](https://hedaai.com/ja/contact) · [開発者向けドキュメント](https://hedaai.com/ja/developers)
 
 ## ガイドと連携方法
 

@@ -1,6 +1,10 @@
 # Produktfotografie-Beleuchtung zuhause einrichten (günstiges DIY)
 
-[HedaAI Blog](README.md) · [Ganzen Artikel lesen](https://hedaai.com/de/blog/product-photography-lighting-setup-at-home)
+[HedaAI Blog](README.md) · Produktfotografie · 2026-02-10 · [Originalartikel](https://hedaai.com/de/blog/product-photography-lighting-setup-at-home)
+
+[English](../en/product-photography-lighting-setup-at-home.md) · [简体中文](../zh/product-photography-lighting-setup-at-home.md) · **Deutsch** · [Español](../es/product-photography-lighting-setup-at-home.md) · [Français](../fr/product-photography-lighting-setup-at-home.md) · [Italiano](../it/product-photography-lighting-setup-at-home.md) · [Nederlands](../nl/product-photography-lighting-setup-at-home.md) · [Português](../pt/product-photography-lighting-setup-at-home.md)
+
+> Bei [HedaAI](https://hedaai.com/) kostet das Standardset mit 12 Bildern und Produkttexten 1 USD. Neue Nutzer erhalten je nach Berechtigung bis zu 2 USD Startguthaben. Der Preis individueller Sets hängt von der Bildanzahl ab.
 
 Ein gutes **Produktfotografie-Beleuchtungs-Setup** entscheidet darüber, ob ein Foto wie ein schneller Handyschuss oder wie ein professionelles Listingbild aussieht. Die gute Nachricht: Du brauchst weder ein Studio noch ein vierstelliges Blitzsystem. Mit einem Fenster, ein paar günstigen Lampen und etwas weißer Pappe kannst du heute Nachmittag saubere Produktfotos zuhause aufnehmen.
 
@@ -69,7 +73,7 @@ Halte das Fülllicht schwächer als das Hauptlicht. Gleich starke Lichter von be
 
 ### Einen sauberen weißen Hintergrund erzielen
 
-Für reinweiße Hintergrundbilder beleuchte den **Hintergrund separat** vom Produkt, oder rücke das Produkt weit genug nach vorne, sodass das Hauptlicht dahinter natürlich abfällt. Ein ausführlicher Leitfaden zur [Produktfotografie mit weißem Hintergrund](https://hedaai.com/de/blog/white-background-product-photography) erklärt Aufbau, Belichtung und Nachbearbeitung — das ist der Aufnahmetyp mit dem höchsten ROI für Amazon- und Shopify-Listings.
+Für reinweiße Hintergrundbilder beleuchte den **Hintergrund separat** vom Produkt, oder rücke das Produkt weit genug nach vorne, sodass das Hauptlicht dahinter natürlich abfällt. Ein ausführlicher Leitfaden zur [Produktfotografie mit weißem Hintergrund](white-background-product-photography.md) erklärt Aufbau, Belichtung und Nachbearbeitung — das ist der Aufnahmetyp mit dem höchsten ROI für Amazon- und Shopify-Listings.
 
 ## Harte Schatten und Farbstiche beseitigen
 
@@ -90,3 +94,33 @@ Ein Farbstich entsteht, wenn dein Foto gelblich, bläulich oder grünlich wirkt 
 - **Lampen auf 5000-5600K abstimmen** (Tageslicht). Vermeide das Mischen von Tageslicht-LEDs mit warmweißen Haushaltslampen.
 - **Weißabgleich einstellen.** Beim Smartphone tippen und halten, um Belichtung/Fokus zu sperren, dann die Wärme im Editor anpassen. Bei einer Kamera einen manuellen Weißabgleich auf einem weißen Blatt Papier setzen.
 - **Referenzaufnahme machen.** Fotografiere zuerst eine weiße oder graue Karte im selben Licht; nutze sie bei der Bearbeitung als Neutralpunkt. Diese einfache Gewohnheit behebt 90% aller Farbstichprobleme.
+
+## Wenn du das Beleuchtungs-Setup lieber ganz überspringen möchtest
+
+Manchmal willst du gar kein Setup aufbauen — du hast ein Produkt in der Hand, ausreichend Tageslicht und einen Abgabetermin. Genau diese Lücke füllt [HedaAI](https://hedaai.com/).
+
+Du lädst deine vorhandenen Produktfotos hoch — ein Foto reicht, mehrere Winkel liefern jedoch bessere Ergebnisse — und HedaAI erstellt daraus ein vollständiges Set aus **12 professionellen E-Commerce-Bildern** (8 Haupt- und Galeriefotos sowie 4 A+-Bannerbilder) inklusive Listing-Text. Besonders stark ist es bei den Aufnahmen, die zuhause am schwierigsten zu beleuchten sind: saubere Weißhintergrundbilder, Lifestyle-Szenen und Infografiken — ganz ohne Studio. Eine kostenlose Erstellung liefert eine Vorschau mit Wasserzeichen, damit du das Ergebnis beurteilen kannst; die erste Zahlung entfernt die Wasserzeichen und schaltet 2K-HD-Downloads frei — für **1,00 $ pro Produkt** (neue Konten erhalten **bis zu 2 USD Startguthaben**, also etwa zwei Produkte kostenlos).
+
+Das ist kein Ersatz dafür, Licht zu verstehen — ein scharfes, ehrliches Ausgangsfoto hilft immer. Aber wenn dein Zwei-Licht-Set noch unterwegs ist, kannst du echte Ergebnisse in der [Beispielgalerie](https://hedaai.com/examples) sehen und die [Preise](https://hedaai.com/) prüfen, bevor du einen Abend damit verbringst, Schaumstoffplatten zusammenzukleben. Für die Ausgangsfotos selbst ergänzt unser Leitfaden zu [Produktfotos, die verkaufen](how-to-take-product-photos-that-sell.md) alles Gesagte ideal.
+
+## Das Fazit
+
+Ein professionelles Produktfotografie-Beleuchtungs-Setup zuhause läuft auf eine Idee hinaus: Schaff eine weiche, große Lichtquelle und kontrolliere ihren Schatten. Fange mit einem Fenster und einer 1-€-Reflexionskarte an; steige auf ein 60–80-€-Zwei-Licht-Set um, wenn du nachts und bei dutzenden Produkten Konsistenz brauchst. Diffundiere, um Schatten aufzuweichen, verwende eine einzige Farbtemperatur, um Farbstiche zu eliminieren, und mache eine weiße Referenzaufnahme, damit die Bearbeitung schnell geht. Beherrsche das, und deine Listings sehen nicht mehr aus wie schnelle Handyfotos, sondern wie Bilder, die wirklich konvertieren.
+
+## Frequently asked questions
+
+### Welche Beleuchtung brauche ich für Produktfotografie zuhause?
+
+Du brauchst weiches, diffuses Licht. Die günstigste Option ist ein großes, nach Norden ausgerichtetes Fenster plus eine weiße Schaumstoffplatte als Reflektor. Ein kleines Zwei-Licht-Set mit Softboxen und Tageslichtlampen mit 5000-5600K gibt dir volle Kontrolle für rund 60-80 €.
+
+### Wie bekomme ich harte Schatten in Produktfotos weg?
+
+Diffundiere die Lichtquelle und mache sie relativ zum Produkt größer. Fotografiere durch einen weißen Vorhang oder Duschvorhang, und platziere auf der Schattenseite eine weiße Karte als Reflektor, um den Schatten aufzuhellen. Je größer und näher die Lichtquelle, desto weicher der Schatten.
+
+### Warum wirken meine Produktfotos gelblich oder bläulich?
+
+Das ist ein Farbstich durch gemischte Lichttemperaturen. Schalte alle Raumlampen aus, damit du nur eine Lichtquelle hast, verwende Lampen mit 5000-5600K, stelle den Weißabgleich manuell ein oder tippe ihn auf dem Smartphone fest, und fotografiere zur Korrektur eine graue oder weiße Karte.
+
+### Kann ich professionelle Produktfotografie nur mit einem Fenster machen?
+
+Ja. Ein großes Fenster liefert weiches, kostenloses, gerichtetes Licht. Diffundiere es mit einem weißen Vorhang, fülle die Schattenseite mit einer weißen Reflexionskarte und fotografiere mittags bei bedecktem Himmel für ein gleichmäßiges Ergebnis. Viele Katalogfotos sind genau so beleuchtet.

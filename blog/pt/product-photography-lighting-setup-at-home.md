@@ -1,6 +1,10 @@
 # Iluminação para Fotografia de Produto em Casa (DIY Barato)
 
-[HedaAI Blog](README.md) · [Ler o artigo completo](https://hedaai.com/pt/blog/product-photography-lighting-setup-at-home)
+[HedaAI Blog](README.md) · Fotografia de Produto · 2026-02-12 · [Artigo original](https://hedaai.com/pt/blog/product-photography-lighting-setup-at-home)
+
+[English](../en/product-photography-lighting-setup-at-home.md) · [简体中文](../zh/product-photography-lighting-setup-at-home.md) · [Deutsch](../de/product-photography-lighting-setup-at-home.md) · [Español](../es/product-photography-lighting-setup-at-home.md) · [Français](../fr/product-photography-lighting-setup-at-home.md) · [Italiano](../it/product-photography-lighting-setup-at-home.md) · [Nederlands](../nl/product-photography-lighting-setup-at-home.md) · **Português**
+
+> Na [HedaAI](https://hedaai.com/), o pacote padrão de 12 imagens com textos custa US$ 1. Novos usuários elegíveis recebem até US$ 2 de crédito. O preço de pacotes personalizados varia conforme o número de imagens.
 
 Uma boa **iluminação para fotografia de produto** é a diferença entre uma foto que parece tirada às pressas com o celular e uma que parece pertencer a um anúncio profissional. A boa notícia: você não precisa de estúdio nem de um kit de flashes de alto custo. Com uma janela, algumas luminárias baratas e cartão branco, você consegue fotografar produtos com qualidade profissional ainda hoje à tarde, em casa.
 
@@ -69,7 +73,7 @@ Mantenha o preenchimento mais fraco do que a luz principal. Luzes iguais dos doi
 
 ### Obtendo um fundo branco limpo
 
-Para fotos com fundo branco puro — as principais imagens de marketplace — ilumine o **fundo separadamente** do produto, ou posicione o produto bem à frente para que a luz principal caia naturalmente atrás dele. Um guia detalhado sobre [fotografia de produto com fundo branco](https://hedaai.com/pt/blog/white-background-product-photography) aborda o fundo sem costura, a exposição e a finalização em profundidade — é a foto com maior ROI para listagens no Amazon e na Shopify.
+Para fotos com fundo branco puro — as principais imagens de marketplace — ilumine o **fundo separadamente** do produto, ou posicione o produto bem à frente para que a luz principal caia naturalmente atrás dele. Um guia detalhado sobre [fotografia de produto com fundo branco](white-background-product-photography.md) aborda o fundo sem costura, a exposição e a finalização em profundidade — é a foto com maior ROI para listagens no Amazon e na Shopify.
 
 ## Elimine sombras duras e dominantes de cor
 
@@ -90,3 +94,33 @@ Uma dominante de cor é quando sua foto fica amarelada, azulada ou esverdeada �
 - **Combine suas lâmpadas em 5000-5600K** (luz do dia). Evite misturar LEDs de luz do dia com lâmpadas domésticas quentes do tipo 'branco morno'.
 - **Ajuste o balanço de branco.** No celular, toque e segure para travar exposição/foco, depois ajuste a temperatura de cor no editor. Na câmera, faça um balanço de branco personalizado a partir de uma folha de papel branco.
 - **Fotografe uma referência.** Tire uma foto de um cartão branco ou cinza na mesma luz antes de começar; use-o como ponto neutro na edição. Esse único hábito resolve 90% dos problemas de dominante de cor.
+
+## Quando você prefere pular toda a configuração de iluminação
+
+Às vezes você não quer montar nada — você tem um produto em mãos, luz do dia razoável e um prazo. É exatamente essa lacuna que o [HedaAI](https://hedaai.com/) preenche.
+
+Você sobe as fotos existentes do seu produto — uma já basta, embora múltiplos ângulos gerem resultados melhores — e o HedaAI as transforma em um conjunto completo de **12 imagens profissionais de e-commerce** (8 fotos principais e de galeria mais 4 imagens de banner A+) junto com o texto do anúncio. É mais eficaz justamente nas fotos mais difíceis de iluminar em casa: imagens principais com fundo branco puro, cenas de lifestyle e infográficos — sem estúdio. A geração gratuita produz uma prévia com marca d'água para você avaliar o resultado, e o primeiro pagamento remove as marcas d'água e desbloqueia downloads em 2K HD, por **$1.00 por produto** (novas contas ganham **até US$ 2 em créditos gratuitos**, equivalente a cerca de dois produtos grátis).
+
+Não é um substituto para entender iluminação — uma foto de origem nítida e honesta sempre ajuda. Mas se o seu kit de duas luzes ainda está no caminho, você pode ver resultados reais na [galeria de exemplos](https://hedaai.com/examples) e conferir o [preço](https://hedaai.com/) antes de passar uma tarde colando isopor. Para as fotos de origem em si, nosso guia sobre [como tirar fotos de produto que vendem](how-to-take-product-photos-that-sell.md) combina muito bem com tudo o que foi apresentado aqui.
+
+## Conclusão
+
+Uma iluminação profissional para fotografia de produto em casa se resume a uma ideia: obter uma luz suave e grande e controlar sua sombra. Comece com uma janela e um cartão de reflexo de R$5; evolua para um kit de R$300–400 quando precisar de consistência à noite e para dezenas de SKUs. Difunda para suavizar sombras, use uma única temperatura de cor para eliminar dominantes e fotografe uma referência branca para agilizar a edição. Domine isso e seus anúncios deixam de parecer capturas de tela e passam a parecer que realmente convertem.
+
+## Frequently asked questions
+
+### Que luzes preciso para fotografar produtos em casa?
+
+Você precisa de luz suave e difusa. A opção mais barata é uma janela grande voltada para o norte (ou sul no hemisfério sul) mais uma placa de isopor branco para refletir a luz de volta. Um kit compacto de dois pontos com softboxes e lâmpadas de 5000-5600K oferece controle total por cerca de R$300-400.
+
+### Como eliminar sombras duras nas fotos de produto?
+
+Difunda a fonte de luz e aumente seu tamanho em relação ao produto. Fotografe através de uma cortina branca fina ou de um tecido translúcido e coloque um cartão branco no lado da sombra para refletir a luz e suavizá-la. Quanto mais perto e maior a fonte de luz, mais suave será a sombra.
+
+### Por que minhas fotos de produto ficam amareladas ou azuladas?
+
+Isso é uma dominante de cor causada pela mistura de temperaturas de cor. Apague as luminárias do cômodo para ter apenas uma fonte de luz, use lâmpadas de 5000-5600K, ajuste o balanço de branco manualmente na câmera ou no celular e fotografe uma folha de papel branco como referência para corrigir na edição.
+
+### Consigo fazer fotos de produto profissionais só com uma janela?
+
+Sim. Uma janela grande oferece luz suave, gratuita e direcional. Difunda-a com uma cortina fina, preencha o lado sombrio com um cartão branco de reflexo e fotografe no meio do dia com céu nublado para o resultado mais equilibrado. Muitas fotos de catálogo são iluminadas exatamente assim.

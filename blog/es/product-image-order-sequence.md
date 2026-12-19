@@ -1,6 +1,10 @@
 # Orden de imágenes de producto: la secuencia que convierte (2026)
 
-[HedaAI Blog](README.md) · [Leer el artículo completo](https://hedaai.com/es/blog/product-image-order-sequence)
+[HedaAI Blog](README.md) · Optimización de fichas · 2026-07-21 · [Artículo original](https://hedaai.com/es/blog/product-image-order-sequence)
+
+[English](../en/product-image-order-sequence.md) · [简体中文](../zh/product-image-order-sequence.md) · [Deutsch](../de/product-image-order-sequence.md) · **Español** · [Français](../fr/product-image-order-sequence.md) · [Italiano](../it/product-image-order-sequence.md) · [Nederlands](../nl/product-image-order-sequence.md) · [Português](../pt/product-image-order-sequence.md)
+
+> En [HedaAI](https://hedaai.com/), el paquete estándar de 12 imágenes y textos cuesta 1 USD. Los nuevos usuarios que cumplan los requisitos reciben hasta 2 USD de saldo. El precio de un paquete personalizado depende de la cantidad de imágenes.
 
 El **orden de imágenes de producto** que eliges decide lo que los compradores ven en los primeros tres segundos — y en móvil, ese orden es el listing en sí. La mayoría de los vendedores se obsesionan con la imagen principal y luego suben el resto en el orden en que se exportaron. Eso deja dinero sobre la mesa. Esta guía te ofrece una secuencia posición por posición que consigue el clic, genera confianza rápido y responde las objeciones en el orden en que los compradores realmente las tienen.
 
@@ -14,7 +18,7 @@ Hay tres razones por las que el orden supera a la cantidad bruta de imágenes:
 - **Los compradores siguen un orden fijo de preguntas.** '¿Qué es?' → '¿Cómo se ve desde todos los ángulos?' → '¿Qué tamaño tiene?' → '¿Es de buena calidad?' → '¿Encajará en mi vida?' Ordena tus imágenes siguiendo eso y eliminas la fricción exactamente en el orden en que aparece.
 - **El móvil muestra menos imágenes por encima del pliegue.** En la mayoría de los marketplaces, el teléfono muestra 1 imagen y un fragmento de la siguiente. El orden que eliges es literalmente lo que más del 70% de tu tráfico ve primero.
 
-Si todavía estás decidiendo cuántos slots rellenar, empieza por [cuántas imágenes de producto necesitas](https://hedaai.com/es/blog/how-many-product-images-do-you-need) y luego vuelve a ordenarlas.
+Si todavía estás decidiendo cuántos slots rellenar, empieza por [cuántas imágenes de producto necesitas](how-many-product-images-do-you-need.md) y luego vuelve a ordenarlas.
 
 ## El orden de imágenes de producto recomendado, posición por posición
 
@@ -68,4 +72,34 @@ Cambia una variable cada vez para poder interpretar el resultado:
 
 Deja correr cada variante el tiempo suficiente para superar el ruido diario — apunta a unos cientos de sesiones por versión antes de fiarte del número. Observa la **tasa de conversión** y, cuando la plataforma lo exponga, el engagement de la galería o la profundidad de scroll por imagen. Mantén constante todos los demás elementos del listing; si cambias el título y el orden de imágenes en la misma semana, no habrás aprendido nada. Lleva un registro sencillo de lo que has probado y qué ha cambiado.
 
-Para saber más sobre qué imágenes merecen un slot, consulta [las imágenes de producto que convierten](https://hedaai.com/es/blog/product-images-that-convert) y los [errores habituales de foto de producto que arruinan las ventas](https://hedaai.com/es/blog/common-product-photo-mistakes-that-kill-sales).
+Para saber más sobre qué imágenes merecen un slot, consulta [las imágenes de producto que convierten](product-images-that-convert.md) y los [errores habituales de foto de producto que arruinan las ventas](common-product-photo-mistakes-that-kill-sales.md).
+
+## Crea la secuencia completa sin un estudio
+
+La parte difícil de un buen orden de imágenes no es decidir la secuencia — es tener las siete imágenes en primer lugar. La mayoría de los vendedores tienen una foto de producto decente y nada más, así que publican dos imágenes y se saltan los slots que realmente convierten.
+
+[HedaAI](https://hedaai.com/) cierra esa brecha. Sube tus fotos de producto existentes — una es suficiente, aunque varios ángulos dan mejores resultados — y genera un conjunto completo de 12 imágenes profesionales de e-commerce: 8 imágenes principales y de galería más 4 imágenes de banner A+, junto con el texto del listing. Eso es suficiente para rellenar cada slot de la tabla anterior: una imagen principal con fondo blanco limpio, escenas lifestyle e infografías, sin necesidad de estudio fotográfico.
+
+Cuesta $1.00 por producto, y las cuentas nuevas reciben hasta 2 USD en créditos gratuitos — aproximadamente dos productos gratis — para que puedas probar una secuencia completa antes de pagar nada. Tu primera generación es una vista previa con marca de agua; el primer pago elimina las marcas de agua y desbloquea las descargas en HD a 2K listas para subir. Mira [ejemplos reales de antes y después](https://hedaai.com/examples) o consulta [el precio sencillo](https://hedaai.com/) para empezar a rellenar tu galería en el orden correcto.
+
+## La conclusión
+
+Una galería excelente no es un montón de fotos — es un argumento construido en orden: ganar el clic, confirmar la elección, resolver el tamaño, demostrar la calidad, mostrar el estilo de vida, vender las características, fijar las expectativas. Empieza con tus imágenes más sólidas, diseña para el móvil y deja que las pruebas A/B refinen la secuencia con el tiempo. Las imágenes importan, pero el orden es lo que convierte a un visitante en comprador.
+
+## Frequently asked questions
+
+### ¿En qué orden deben ir las imágenes de producto?
+
+Empieza con una imagen principal con fondo blanco limpio, luego un ángulo hero, una foto de escala, un primer plano de detalle, una escena lifestyle, una infografía y el packaging o el contenido de la caja. Esta secuencia responde las preguntas del comprador en el orden en que las tiene.
+
+### ¿Qué imagen de producto debe ocupar la segunda posición?
+
+Tu imagen no principal más persuasiva: normalmente tu mejor ángulo hero o una foto lifestyle. La posición 2 recibe más atención que cualquier otra imagen después de la principal, sobre todo en móvil, así que debe confirmar la decisión del comprador rápidamente.
+
+### ¿El orden de las imágenes de producto afecta la tasa de conversión?
+
+Sí. Los compradores deslizan galerías rápido y abandonan pronto, así que poner tus imágenes más sólidas al principio y las fotos de escala y detalle cerca del inicio elimina la fricción antes. Adelantar los puntos fuertes suele mejorar la conversión, especialmente en móvil.
+
+### ¿Cómo hago una prueba A/B de la secuencia de imágenes de producto?
+
+Cambia una variable cada vez — por ejemplo, intercambia qué imagen ocupa la posición 2 — y deja correr cada versión durante unos cientos de sesiones antes de leer la tasa de conversión. Mantén constante todos los demás elementos del listing para que el resultado sea fiable.

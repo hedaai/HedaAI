@@ -1,6 +1,10 @@
 # Product Image Order: The Sequence That Converts (2026)
 
-[HedaAI Blog](README.md) · [Read the full article](https://hedaai.com/blog/product-image-order-sequence)
+[HedaAI Blog](README.md) · Listing Optimization · 2026-07-21 · [Original article](https://hedaai.com/blog/product-image-order-sequence)
+
+**English** · [简体中文](../zh/product-image-order-sequence.md) · [Deutsch](../de/product-image-order-sequence.md) · [Español](../es/product-image-order-sequence.md) · [Français](../fr/product-image-order-sequence.md) · [Italiano](../it/product-image-order-sequence.md) · [Nederlands](../nl/product-image-order-sequence.md) · [Português](../pt/product-image-order-sequence.md)
+
+> Current offer on [HedaAI](https://hedaai.com/) — $1 per standard set of 12 images with listing copy. Eligible new users get up to $2 in credit. Custom pricing depends on image count.
 
 The **product image order** you choose decides what shoppers see in the first three seconds — and on mobile, that order is the listing. Most sellers obsess over the main image and then dump the rest in whatever order they were exported. That leaves money on the table. This guide gives you a slot-by-slot sequence that earns the click, builds trust fast, and answers objections in the order buyers actually have them.
 
@@ -14,7 +18,7 @@ There are three reasons order beats raw image count:
 - **Buyers have a fixed question order.** "What is it?" → "What does it look like from every side?" → "How big is it?" → "Is the quality good?" → "Will it fit my life?" Sequence your images to that, and you remove friction in the exact order it appears.
 - **Mobile shows fewer images before the fold.** On most marketplaces a phone shows 1 image plus a sliver of the next. The order you pick is literally what 70%+ of your traffic sees first.
 
-If you're still deciding how many slots to fill, start with [how many product images you need](https://hedaai.com/blog/how-many-product-images-do-you-need), then come back to sequence them.
+If you're still deciding how many slots to fill, start with [how many product images you need](how-many-product-images-do-you-need.md), then come back to sequence them.
 
 ## The recommended product image order, slot by slot
 
@@ -68,4 +72,34 @@ Change one variable at a time so you can read the result:
 
 Run each variant long enough to clear daily noise — aim for a few hundred sessions per version before trusting the number. Watch **conversion rate** and, where the platform exposes it, gallery engagement or image scroll depth. Hold every other listing element constant; if you change the title and the image order in the same week, you've learned nothing. Keep a simple log of what you tried and what moved.
 
-For more on which images deserve a slot at all, see [the product images that convert](https://hedaai.com/blog/product-images-that-convert) and the [common product photo mistakes that kill sales](https://hedaai.com/blog/common-product-photo-mistakes-that-kill-sales).
+For more on which images deserve a slot at all, see [the product images that convert](product-images-that-convert.md) and the [common product photo mistakes that kill sales](common-product-photo-mistakes-that-kill-sales.md).
+
+## Build the full sequence without a studio
+
+The hard part of a good image order isn't deciding the sequence — it's having all seven images in the first place. Most sellers have one decent product photo and nothing else, so they ship two images and skip the slots that actually convert.
+
+[HedaAI](https://hedaai.com/) closes that gap. Upload your existing product photos — one is enough, though multiple angles give better results — and it generates a full set of 12 professional e-commerce images: 8 main and gallery shots plus 4 A+ banner images, along with listing copy. That's enough to fill every slot in the table above: a clean white-background main image, lifestyle scenes, and infographics, with no photo studio required.
+
+It costs $1.00 per product, and new accounts get up to $2 in free credits — about two products free — so you can test a full sequence before paying anything. Your first run is a watermarked preview; the first payment removes watermarks and unlocks 2K HD downloads ready to upload. See [real before-and-after examples](https://hedaai.com/examples) or check [the simple pricing](https://hedaai.com/) to start filling your gallery in the right order.
+
+## The takeaway
+
+A great gallery isn't a pile of pictures — it's an argument made in order: win the click, confirm the choice, settle size, prove quality, show the life, sell the features, set expectations. Lead with your strongest images, build for the phone, and let A/B tests refine the sequence over time. The images matter, but the order is what turns a browser into a buyer.
+
+## Frequently asked questions
+
+### What order should product images be in?
+
+Lead with a clean white-background main image, then a hero angle, a scale shot, a detail close-up, a lifestyle scene, an infographic, and packaging or what's in the box. This sequence answers buyer questions in the order they have them.
+
+### Which product image should come second?
+
+Your most persuasive non-main image — usually your best hero angle or a lifestyle shot. Slot 2 gets the most attention after the main image, especially on mobile, so it should confirm the buyer's choice fast.
+
+### Does product image order affect conversion rate?
+
+Yes. Shoppers swipe galleries quickly and drop off fast, so your strongest images early and your scale and detail shots near the top remove friction sooner. Front-loading the payoff typically lifts conversion, especially on phones.
+
+### How do I A/B test my product image sequence?
+
+Change one variable at a time — for example, swap which image sits in slot 2 — and run each version for a few hundred sessions before reading conversion rate. Keep every other listing element constant so the result is clean.

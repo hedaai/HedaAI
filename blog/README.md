@@ -1,53 +1,53 @@
 # HedaAI Blog
 
-Start with a phone, a window and one product. Each language collection includes three practical excerpts you can read here, followed by a topic index with summaries and links to the full articles on HedaAI.
+Browse the complete articles and FAQs by language. Each edition links to its original publication. Pricing notes reflect the standard offer at the time of this documentation update. Check [HedaAI](https://hedaai.com/) for current offers.
 
-[Latest articles](https://hedaai.com/blog) · [RSS](https://hedaai.com/blog/feed.xml) · [Article sitemap](https://hedaai.com/sitemap-blog.xml) · [HedaAI](../README.md)
+[Latest articles](https://hedaai.com/blog) · [RSS](https://hedaai.com/blog/feed.xml) · [Article sitemap](https://hedaai.com/sitemap-blog.xml) · [Guides](../guides/README.md) · [HedaAI](../README.md)
 
 ## [English](en/README.md)
 
-- [Product Photography With a Phone: Pro Shots in 2026](en/product-photography-with-a-phone.md)
-- [Product Photography Lighting Setup at Home (Cheap DIY)](en/product-photography-lighting-setup-at-home.md)
-- [Product Image Order: The Sequence That Converts (2026)](en/product-image-order-sequence.md)
+- [Ghost Mannequin Photography: The Complete Guide](en/ghost-mannequin-photography.md)
+- [A/B Testing Product Images: A Seller's Playbook](en/product-image-ab-testing.md)
+- [AI Product Photography Prompts That Actually Work](en/ai-product-photography-prompts.md)
 
 ## [简体中文](zh/README.md)
 
-- [手机拍产品图：2026年拍出专业级电商大片](zh/product-photography-with-a-phone.md)
-- [在家搭建产品摄影布光方案（低成本DIY）](zh/product-photography-lighting-setup-at-home.md)
-- [产品图片顺序：2026年最能出单的展示序列](zh/product-image-order-sequence.md)
+- [隐形模特（假人）拍摄完全指南](zh/ghost-mannequin-photography.md)
+- [商品图 A/B 测试实战手册](zh/product-image-ab-testing.md)
+- [真正管用的 AI 商品摄影提示词（附实例）](zh/ai-product-photography-prompts.md)
 
 ## [Deutsch](de/README.md)
 
-- [Produktfotografie mit dem Handy: Profi-Aufnahmen im Jahr 2026](de/product-photography-with-a-phone.md)
-- [Produktfotografie-Beleuchtung zuhause einrichten (günstiges DIY)](de/product-photography-lighting-setup-at-home.md)
-- [Produktbild-Reihenfolge: Die Galerie-Sequenz, die wirklich konvertiert (2026)](de/product-image-order-sequence.md)
+- [Ghost-Mannequin-Fotografie: der komplette Leitfaden](de/ghost-mannequin-photography.md)
+- [A/B-Tests für Produktbilder: Das Playbook für Verkäufer](de/product-image-ab-testing.md)
+- [KI-Prompts für Produktfotos, die wirklich funktionieren](de/ai-product-photography-prompts.md)
 
 ## [Español](es/README.md)
 
-- [Fotografía de producto con el móvil: fotos profesionales en 2026](es/product-photography-with-a-phone.md)
-- [Iluminación para fotografía de producto en casa (DIY económico)](es/product-photography-lighting-setup-at-home.md)
-- [Orden de imágenes de producto: la secuencia que convierte (2026)](es/product-image-order-sequence.md)
+- [Fotografía con Maniquí Invisible: la Guía Completa](es/ghost-mannequin-photography.md)
+- [Test A/B de Imágenes de Producto: Guía para Vendedores](es/product-image-ab-testing.md)
+- [Prompts de Fotografía de Producto con IA Que Funcionan](es/ai-product-photography-prompts.md)
 
 ## [Français](fr/README.md)
 
-- [Photographie Produit avec un Téléphone : Photos Pro en 2026](fr/product-photography-with-a-phone.md)
-- [Éclairage photo produit maison : installation DIY pas chère](fr/product-photography-lighting-setup-at-home.md)
-- [Ordre des images produit : la séquence qui convertit (2026)](fr/product-image-order-sequence.md)
+- [Photographie Mannequin Invisible : le Guide Complet](fr/ghost-mannequin-photography.md)
+- [A/B Tester ses Images Produit : le Guide du Vendeur](fr/product-image-ab-testing.md)
+- [Prompts de Photo Produit par IA Qui Fonctionnent](fr/ai-product-photography-prompts.md)
 
 ## [Italiano](it/README.md)
 
-- [Fotografia di Prodotto con lo Smartphone: Scatti Professionali nel 2026](it/product-photography-with-a-phone.md)
-- [Illuminazione per Fotografia di Prodotto a Casa (Fai da Te Economico)](it/product-photography-lighting-setup-at-home.md)
-- [Ordine delle Immagini Prodotto: La Sequenza che Converte (2026)](it/product-image-order-sequence.md)
+- [Fotografia Ghost Mannequin: la Guida Completa](it/ghost-mannequin-photography.md)
+- [A/B Test delle Immagini Prodotto: il Manuale del Venditore](it/product-image-ab-testing.md)
+- [Prompt di Fotografia Prodotto con IA che Funzionano](it/ai-product-photography-prompts.md)
 
 ## [Nederlands](nl/README.md)
 
-- [Productfotografie met je telefoon: professionele foto's in 2026](nl/product-photography-with-a-phone.md)
-- [Productfotografie belichting thuis instellen (goedkope DIY)](nl/product-photography-lighting-setup-at-home.md)
-- [Volgorde productafbeeldingen: de reeks die converteert (2026)](nl/product-image-order-sequence.md)
+- [Ghost Mannequin-fotografie: de Complete Gids](nl/ghost-mannequin-photography.md)
+- [A/B-testen van Productfoto's: het Draaiboek](nl/product-image-ab-testing.md)
+- [AI-prompts voor Productfotografie die Echt Werken](nl/ai-product-photography-prompts.md)
 
 ## [Português](pt/README.md)
 
-- [Fotografia de Produto com Celular: Fotos Profissionais em 2026](pt/product-photography-with-a-phone.md)
-- [Iluminação para Fotografia de Produto em Casa (DIY Barato)](pt/product-photography-lighting-setup-at-home.md)
-- [Ordem das Imagens do Produto: A Sequência que Converte (2026)](pt/product-image-order-sequence.md)
+- [Fotografia com Manequim Invisível: o Guia Completo](pt/ghost-mannequin-photography.md)
+- [Teste A/B de Imagens de Produto: Manual do Vendedor](pt/product-image-ab-testing.md)
+- [Prompts de Fotografia de Produto com IA Que Funcionam](pt/ai-product-photography-prompts.md)

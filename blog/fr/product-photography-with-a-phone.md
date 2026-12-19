@@ -1,6 +1,10 @@
 # Photographie Produit avec un Téléphone : Photos Pro en 2026
 
-[HedaAI Blog](README.md) · [Lire l’article complet](https://hedaai.com/fr/blog/product-photography-with-a-phone)
+[HedaAI Blog](README.md) · Photographie de produit · 2026-02-17 · [Article original](https://hedaai.com/fr/blog/product-photography-with-a-phone)
+
+[English](../en/product-photography-with-a-phone.md) · [简体中文](../zh/product-photography-with-a-phone.md) · [Deutsch](../de/product-photography-with-a-phone.md) · [Español](../es/product-photography-with-a-phone.md) · **Français** · [Italiano](../it/product-photography-with-a-phone.md) · [Nederlands](../nl/product-photography-with-a-phone.md) · [Português](../pt/product-photography-with-a-phone.md)
+
+> Chez [HedaAI](https://hedaai.com/), le pack standard de 12 images avec textes coûte 1 USD. Les nouveaux utilisateurs éligibles reçoivent jusqu’à 2 USD de crédit. Les autres tarifs varient selon le nombre d’images.
 
 Pas besoin d'un reflex pour vendre en ligne — il vous faut une photo nette, propre et bien éclairée, et votre téléphone peut y arriver. La **photographie produit avec un téléphone** est aujourd'hui suffisamment performante pour les fiches Amazon, Shopify et eBay, à condition de maîtriser trois paramètres : la mise au point, l'exposition et la lumière. Ce guide détaille les réglages exacts, le quadrillage, la stabilisation, l'installation lumineuse et les étapes de retouche qui transforment un cliché banal en photo qui convertit.
 
@@ -76,7 +80,7 @@ Une fois la photo nette et bien éclairée, le fond et la post-production déter
 
 ### Photographier devant un fond propre et simple
 
-Pour la [photographie produit sur fond blanc](https://hedaai.com/fr/blog/white-background-product-photography), un rouleau de papier blanc courbé contre le mur (un « fond continu ») supprime la ligne d'horizon et vous donne cet aspect studio sans couture. Pas de fond continu ? Un mur blanc et une table propres, ou une surface gris neutre, se retouchent tous facilement ensuite.
+Pour la [photographie produit sur fond blanc](white-background-product-photography.md), un rouleau de papier blanc courbé contre le mur (un « fond continu ») supprime la ligne d'horizon et vous donne cet aspect studio sans couture. Pas de fond continu ? Un mur blanc et une table propres, ou une surface gris neutre, se retouchent tous facilement ensuite.
 
 ### Retoucher pour la couleur et la cohérence, pas pour les effets
 
@@ -88,3 +92,29 @@ Une retouche légère et honnête rend une photo de téléphone professionnelle 
 - **Supprimer la poussière, les empreintes et les reflets parasites**
 
 Ne sur-retouchez pas. Les acheteurs qui reçoivent un produit qui ne ressemble pas du tout à la photo laissent des retours et de mauvais avis. L'exactitude prime sur le flatteur.
+
+## Transformer une photo de téléphone en série d'images complète
+
+Voici la réalité : une seule photo nette prise au téléphone est un excellent point de départ, mais une fiche produit a besoin d'une *série* — une image principale propre, des mises en scène lifestyle, des photos de détails et des bannières A+. Tout refilmer prend du temps, c'est là que la photo produit DIY devient laborieuse.
+
+C'est exactement là qu'intervient [HedaAI](https://hedaai.com/). Vous importez vos photos prises au téléphone — une seule suffit, mais quelques angles donnent de meilleurs résultats — et il génère une série complète de **12 images e-commerce professionnelles** (8 photos principales et de galerie plus 4 bannières A+) accompagnées du texte de la fiche produit. Il excelle précisément dans ce qui est difficile à réaliser manuellement avec un téléphone : des images principales sur fond blanc pur, des mises en scène lifestyle et des infographies — sans studio photo.
+
+Le tarif est de **1,00 $ par produit**, et les nouveaux comptes reçoivent **jusqu’à 2 USD de crédits offerts** (soit environ deux produits gratuits) pour l'essayer. Un essai gratuit vous donne un aperçu avec filigrane pour juger la qualité avant de vous engager ; votre premier paiement supprime les filigranes et débloque les téléchargements HD en 2K. Consultez de [vrais exemples avant/après](https://hedaai.com/examples) ou les [détails tarifaires](https://hedaai.com/) pour comparer avec une journée de prise de vue et de retouche DIY. Plus votre photo de téléphone est bonne — nette, bien éclairée, couleurs fidèles — meilleure sera la série générée, donc les réglages ci-dessus valent toujours la peine.
+
+## L'essentiel à retenir
+
+La photographie produit professionnelle avec un téléphone repose sur les fondamentaux, pas sur le matériel : photographiez avec l'objectif principal 1× et le quadrillage activé, appuyez pour verrouiller la mise au point et l'exposition (en baissant légèrement l'exposition), stabilisez sur un mini-trépied avec minuteur, éclairez depuis une grande fenêtre avec un réflecteur blanc, et terminez par une retouche légère et honnête. Réussissez un cliché propre, puis répétez la recette pour chaque angle — ou importez cette unique photo dans un outil IA et laissez-le construire le reste de la série pour vous.
+
+## Frequently asked questions
+
+### Peut-on faire des photos de produit professionnelles avec un téléphone ?
+
+Oui. Un téléphone moderne offre largement assez de résolution et de plage dynamique pour des photos de produit destinées aux marketplaces. L'essentiel, c'est une lumière douce et homogène et un fond propre, pas l'appareil.
+
+### Quels réglages de l'appareil photo privilégier pour les photos de produit ?
+
+Utilisez l'objectif principal arrière (1x), verrouillez la mise au point et l'exposition par appui long, activez la grille et évitez le zoom numérique. Photographiez à la résolution maximale et avec une bonne lumière plutôt que de compter sur le mode nuit.
+
+### Comment obtenir un fond blanc propre avec un téléphone ?
+
+Photographiez devant une feuille de papier blanc incurvée derrière le produit, près d'une grande fenêtre, puis uniformisez le fond dans un éditeur, ou utilisez un outil d'IA pour appliquer un fond blanc pur.

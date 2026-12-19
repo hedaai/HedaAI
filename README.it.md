@@ -1,18 +1,38 @@
-# HedaAI · Fotografia di prodotto e testi con l’IA
+# HedaAI · Generazione di immagini con IA per chi vende online
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **Italiano** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Nederlands](README.nl.md) · [Português](README.pt.md)
 
-Dalle foto dello smartphone, HedaAI crea immagini per Amazon, Shopify ed eBay. Abbina una foto principale su fondo bianco a scene d’uso, dettagli e banner A+. Ricevi anche titolo, punti di forza e descrizione nella lingua del tuo mercato.
+Crea un set completo di immagini professionali a partire dalle foto del telefono.
 
-**[Prova HedaAI · hedaai.com ↗](https://hedaai.com/)** · [Documentazione in inglese](https://hedaai.com/developers)
+**1 USD per il set standard · anteprima gratuita · nessun abbonamento**
 
-[![Orecchini indossati e in primo piano, fotografie di profumi](https://hedaai.com/og-image-v3.png)](https://hedaai.com/)
+Fino a 2 USD di credito per i nuovi utenti · 12 immagini e testi in circa 10 minuti · 10 ritocchi gratuiti per set
 
-## Dalla foto alla scheda prodotto
+**[Carica una foto e prova gratis ↗](https://hedaai.com/)** · [Guarda gli esempi](https://hedaai.com/examples) · [hedaai.com](https://hedaai.com/)
 
-1. **Fotografa il prodotto.** Basta una foto nitida. Per una tazza termica, aggiungi primi piani del coperchio e della finitura.
-2. **Scegli mercato, lingua e inquadrature.** Di base l’API genera otto immagini per la galleria e quattro banner A+. Puoi anche richiedere un solo dettaglio.
-3. **Verifica prima di pubblicare.** Controlla colore, logo, misure e dati della descrizione. Ritocca una zona o prepara una versione in un’altra lingua.
+[![Crea un set completo di immagini professionali a partire dalle foto del telefono.](https://images.hedaai.com/demo/home/v2/hero/reel-16x9.jpg)](https://hedaai.com/examples)
+
+Il set standard comprende **8 immagini per la galleria, 4 banner A+ e i testi della scheda prodotto**. Basta una foto nitida. Aggiungi altre angolazioni, misure e specifiche per curare i dettagli.
+
+Le anteprime hanno una filigrana. Il primo pagamento la rimuove e abilita i download in 2K. Il costo dei set personalizzati dipende dal numero di immagini.
+
+**Piattaforme di vendita**
+
+Amazon · TEMU · SHEIN · TikTok Shop · Shopify · eBay · Walmart · Wayfair
+
+## Ritocca solo la zona che scegli
+
+Nel browser del computer, seleziona la zona da cambiare e descrivi la modifica. Puoi anche rimuovere lo sfondo, modificare il testo e aggiungere le misure.
+
+| Prima | Dopo |
+| --- | --- |
+| ![Prima](https://images.hedaai.com/demo/home/v1/editor-en.jpg) | ![Dopo](https://images.hedaai.com/demo/home/v2/editor/editor-after-en.jpg) |
+
+## [Guide in inglese](guides/en/README.md)
+
+[Quick start: your first image kit](guides/en/quick-start.md) · [Review, download and unlock your images](guides/en/results.md) · [How pricing works](guides/en/pricing.md)
+
+[Guide in inglese ↗](https://hedaai.com/help) · [Contattaci](https://hedaai.com/contact) · [Documentazione in inglese](https://hedaai.com/developers)
 
 ## Guide e integrazioni
 

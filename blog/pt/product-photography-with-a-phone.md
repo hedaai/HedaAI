@@ -1,6 +1,10 @@
 # Fotografia de Produto com Celular: Fotos Profissionais em 2026
 
-[HedaAI Blog](README.md) · [Ler o artigo completo](https://hedaai.com/pt/blog/product-photography-with-a-phone)
+[HedaAI Blog](README.md) · Fotografia de Produto · 2026-02-19 · [Artigo original](https://hedaai.com/pt/blog/product-photography-with-a-phone)
+
+[English](../en/product-photography-with-a-phone.md) · [简体中文](../zh/product-photography-with-a-phone.md) · [Deutsch](../de/product-photography-with-a-phone.md) · [Español](../es/product-photography-with-a-phone.md) · [Français](../fr/product-photography-with-a-phone.md) · [Italiano](../it/product-photography-with-a-phone.md) · [Nederlands](../nl/product-photography-with-a-phone.md) · **Português**
+
+> Na [HedaAI](https://hedaai.com/), o pacote padrão de 12 imagens com textos custa US$ 1. Novos usuários elegíveis recebem até US$ 2 de crédito. O preço de pacotes personalizados varia conforme o número de imagens.
 
 Você não precisa de uma câmera DSLR para vender online — você precisa de uma foto limpa, nítida e bem iluminada, e seu celular consegue entregar isso. **A fotografia de produto com celular** já está no nível necessário para anúncios no Mercado Livre, Shopee, Amazon e Shopify, desde que você controle três coisas: foco, exposição e luz. Este guia mostra as configurações exatas, o uso de grades, a estabilização, a montagem da iluminação e os passos de edição que transformam uma foto casual em uma imagem que converte.
 
@@ -76,7 +80,7 @@ Com a foto nítida e bem iluminada, o fundo e a pós-produção decidem se ela p
 
 ### Fotografe sobre uma superfície limpa e simples
 
-Para [fotografia de produto em fundo branco](https://hedaai.com/pt/blog/white-background-product-photography), um rolo de papel cartão branco curvado até a parede (um "sweep") elimina a linha do horizonte e dá aquela aparência de estúdio sem emendas. Sem o sweep? Uma parede branca limpa com uma mesa, ou uma superfície cinza neutra, ambas ficam fáceis de editar depois.
+Para [fotografia de produto em fundo branco](white-background-product-photography.md), um rolo de papel cartão branco curvado até a parede (um "sweep") elimina a linha do horizonte e dá aquela aparência de estúdio sem emendas. Sem o sweep? Uma parede branca limpa com uma mesa, ou uma superfície cinza neutra, ambas ficam fáceis de editar depois.
 
 ### Edite para cor e consistência, não para efeitos
 
@@ -88,3 +92,29 @@ Uma edição leve e honesta transforma uma foto de celular em algo profissional:
 - **Remova poeira, impressões digitais e reflexos indesejados**
 
 Não exagere na edição. Compradores que recebem um produto que não se parece com a foto deixam devoluções e avaliações negativas. Fidelidade ao produto real bate qualquer embeleziamento.
+
+## Transforme uma foto de celular em um conjunto completo de imagens
+
+A realidade é essa: uma foto nítida de celular é um ótimo ponto de partida, mas um anúncio precisa de um *conjunto* — uma imagem principal limpa, cenas de uso, fotos de detalhes e banners A+. Retirar todas essas fotos é onde a fotografia de produto faça-você-mesmo fica lenta.
+
+É exatamente aqui que o [HedaAI](https://hedaai.com/) se encaixa. Você faz o upload das suas fotos de celular — uma já basta, mas alguns ângulos geram resultados melhores — e ele gera um conjunto completo de **12 imagens profissionais de e-commerce** (8 imagens principais e de galeria, mais 4 banners A+) junto com o texto do anúncio. É mais forte exatamente no que é difícil de fazer manualmente com celular: imagens principais com fundo branco puro, cenas de lifestyle e infográficos — sem estúdio fotográfico.
+
+O custo é de **$1,00 por produto**, e novas contas recebem **até US$ 2 em créditos gratuitos** (aproximadamente dois produtos grátis) para experimentar. A versão gratuita gera uma prévia com marca d'água para você avaliar a qualidade primeiro; o primeiro pagamento remove as marcas d'água e libera downloads em HD 2K. Veja [exemplos reais de antes e depois](https://hedaai.com/examples) ou confira os [detalhes de preço](https://hedaai.com/) para comparar com um dia de fotografia e edição manual. Quanto melhor a foto do celular que você enviar — nítida, bem iluminada, com cores fiéis — melhor será o conjunto gerado, então as configurações acima continuam valendo a pena.
+
+## Conclusão
+
+Fotos de produto com aparência profissional usando celular dependem de fundamentos, não de equipamento: fotografe com a lente principal (1×) com grades ativadas, toque para travar foco e exposição (e abaixe um pouco a exposição), estabilize em um mini tripé com temporizador, ilumine com uma janela grande e um cartão refletor branco, e finalize com edição leve e fiel. Acerte uma foto limpa e você pode repetir a receita para cada ângulo — ou enviar essa única foto para uma ferramenta de IA e deixar ela construir o resto do conjunto para você.
+
+## Frequently asked questions
+
+### Dá para tirar fotos de produto profissionais com o celular?
+
+Sim. Um celular moderno tem resolução e alcance dinâmico de sobra para fotos de produto em marketplaces. O segredo é luz suave e uniforme e um fundo limpo, não a câmera.
+
+### Quais ajustes da câmera do celular são melhores para fotos de produto?
+
+Use a lente traseira principal (1x), trave o foco e a exposição tocando e segurando, ative as linhas de grade e evite o zoom digital. Fotografe na resolução máxima e com boa luz, em vez de depender do modo noturno.
+
+### Como consigo um fundo branco limpo com o celular?
+
+Fotografe sobre uma folha de papel branco curvada atrás do produto, perto de uma janela grande, e depois uniformize o fundo em qualquer editor, ou use uma ferramenta de IA para aplicar um fundo branco puro.

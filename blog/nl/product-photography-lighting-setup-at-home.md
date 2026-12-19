@@ -1,6 +1,10 @@
 # Productfotografie belichting thuis instellen (goedkope DIY)
 
-[HedaAI Blog](README.md) · [Lees het hele artikel](https://hedaai.com/nl/blog/product-photography-lighting-setup-at-home)
+[HedaAI Blog](README.md) · Productfotografie · 2026-02-11 · [Origineel artikel](https://hedaai.com/nl/blog/product-photography-lighting-setup-at-home)
+
+[English](../en/product-photography-lighting-setup-at-home.md) · [简体中文](../zh/product-photography-lighting-setup-at-home.md) · [Deutsch](../de/product-photography-lighting-setup-at-home.md) · [Español](../es/product-photography-lighting-setup-at-home.md) · [Français](../fr/product-photography-lighting-setup-at-home.md) · [Italiano](../it/product-photography-lighting-setup-at-home.md) · **Nederlands** · [Português](../pt/product-photography-lighting-setup-at-home.md)
+
+> Bij [HedaAI](https://hedaai.com/) kost de standaardset van 12 afbeeldingen met tekst 1 USD. Nieuwe gebruikers die aan de voorwaarden voldoen krijgen tot 2 USD tegoed. De prijs van een aangepaste set hangt af van het aantal beelden.
 
 Een goede **productfotografie-belichting** is het verschil tussen een foto die eruitziet als een telefoonsnapshot en een foto die thuishoort in een betaalde advertentie. Het goede nieuws: je hebt geen studio of een dure stroboscoopset nodig. Met een raam, een paar goedkope lampen en wat wit karton kun je vanmiddag al nette productfoto's maken thuis.
 
@@ -69,7 +73,7 @@ Houd het opvullicht zwakker dan het hoofdlicht. Gelijke lampen aan beide kanten 
 
 ### Een schone witte achtergrond
 
-Voor pure-witte-achtergrond-hoofdfoto's verlicht je de **achtergrond apart** van het product, of zet je het product ver genoeg naar voren zodat je hoofdlicht van nature wegvalt achter het product. Een uitgebreide gids over [witte achtergrond productfotografie](https://hedaai.com/nl/blog/white-background-product-photography) behandelt de sweep, belichting en nabewerking in detail — dit is de shot met de hoogste ROI voor Amazon- en Shopify-listings.
+Voor pure-witte-achtergrond-hoofdfoto's verlicht je de **achtergrond apart** van het product, of zet je het product ver genoeg naar voren zodat je hoofdlicht van nature wegvalt achter het product. Een uitgebreide gids over [witte achtergrond productfotografie](white-background-product-photography.md) behandelt de sweep, belichting en nabewerking in detail — dit is de shot met de hoogste ROI voor Amazon- en Shopify-listings.
 
 ## Harde schaduwen en kleurzweem elimineren
 
@@ -90,3 +94,33 @@ Een kleurzweem ontstaat wanneer je foto er geel, blauw of groen uitziet — mees
 - **Stem je lampen af op 5000-5600K** (daglicht). Vermijd het mengen van daglicht-LED's met warme 'zachtwit' huishoudlampen.
 - **Stel de witbalans in.** Op een telefoon tik en houd je vast om belichting/focus te vergrendelen, en pas de warmte daarna aan in je editor. Op een camera schiet je een handmatige witbalans op een vel wit papier.
 - **Fotografeer een referentie.** Maak eerst een foto van een witte of grijze kaart in hetzelfde licht; gebruik die als neutraal referentiepunt bij bewerking. Deze ene gewoonte lost 85% van de kleurproblemen op.
+
+## Als je de belichtingsopstelling liever helemaal overslaat
+
+Soms wil je helemaal geen opstelling bouwen — je hebt een product bij de hand, redelijk daglicht en een deadline. Dat is precies de leemte die [HedaAI](https://hedaai.com/) opvult.
+
+Je uploadt je bestaande productfoto's — één is genoeg, maar meerdere hoeken geven betere resultaten — en HedaAI zet ze om in een complete set van **12 professionele e-commerceafbeeldingen** (8 hoofd- en galerij-foto's plus 4 A+-bannerafbeeldingen) inclusief producttekst. Het is het sterkst bij shots die thuis het moeilijkst te belichten zijn: strakke hoofdfoto's met een witte achtergrond, lifestyle-scenes en infographics — geen studio vereist. Een gratis run levert een voorbeeld met watermerk zodat je het resultaat kunt beoordelen, en de eerste betaling verwijdert watermerken en ontgrendelt 2K HD-downloads, voor **$1,00 per product** (nieuwe accounts krijgen **tot 2 USD aan gratis tegoed**, goed voor ongeveer twee producten gratis).
+
+Het vervangt het begrip van licht niet — een scherpe, eerlijke bronafbeelding helpt altijd. Maar als je twee-lamp-kit nog in de post zit, kun je echte output bekijken in de [voorbeeldengalerij](https://hedaai.com/examples) en de [prijzen](https://hedaai.com/) checken voordat je een avond bezig bent met het vastplakken van schuimkartonplaten. Voor de bronafbeeldingen zelf werkt onze gids over [productfoto's maken die verkopen](how-to-take-product-photos-that-sell.md) goed samen met alles hierboven.
+
+## De conclusie
+
+Een professionele productfotografie-belichting thuis draait om één idee: zorg voor een zacht, groot licht en beheers de schaduw ervan. Begin met een raam en een reflectiekaart van €1; schakel over op een twee-lamp-kit van $60–80 als je 's avonds en bij tientallen producten consistentie nodig hebt. Diffuseer om schaduwen te verzachten, gebruik één kleurtemperatuur om kleurzweem te elimineren, en fotografeer een witte referentie zodat bewerking snel gaat. Beheers dat, en je listings zien er niet meer uit als snapshots maar als foto's die converteren.
+
+## Frequently asked questions
+
+### Welke lampen heb ik nodig voor productfotografie thuis?
+
+Je hebt zacht, gediffuseerd licht nodig. De goedkoopste optie is een helder noord-raam plus een witte schuimkartonplaat om licht terug te kaatsen. Een kleine twee-lamp-kit met softboxen en 5000-5600K daglichtlampen geeft je volledige controle voor ongeveer $60-80.
+
+### Hoe verwijder ik harde schaduwen van productfoto's?
+
+Diffuseer de lichtbron en maak hem groter ten opzichte van het product. Schiet door een dunne witte gordijn of douchegordijn, en plaats daarna een witte kartonplaat aan de schaduwkant om licht terug te kaatsen en de schaduw op te lichten. Hoe groter en dichter de lichtbron, hoe zachter de schaduw.
+
+### Waarom zien mijn productfoto's er geel of blauw uit?
+
+Dat is een kleurzweem door gemengde kleurtemperaturen. Zet kamerlampen uit zodat je maar een lichtbron hebt, gebruik lampen van 5000-5600K, stel een handmatige witbalans in op je camera of tik hem in op je telefoon, en fotografeer een grijs- of witkaart als referentie om te corrigeren tijdens bewerking.
+
+### Kan ik professionele productfotografie maken met alleen een raam?
+
+Ja. Een groot raam geeft zacht, gratis en directioneel licht. Diffuseer het met een dun gordijn, vul de schaduwkant op met een witte reflectiekaart en fotografeer overdag bij bewolkt weer voor het meest egale resultaat. Veel catalogusfoto's van hoge kwaliteit worden precies zo belicht.

@@ -1,6 +1,10 @@
 # Product Photography With a Phone: Pro Shots in 2026
 
-[HedaAI Blog](README.md) · [Read the full article](https://hedaai.com/blog/product-photography-with-a-phone)
+[HedaAI Blog](README.md) · Product Photography · 2026-02-16 · [Original article](https://hedaai.com/blog/product-photography-with-a-phone)
+
+**English** · [简体中文](../zh/product-photography-with-a-phone.md) · [Deutsch](../de/product-photography-with-a-phone.md) · [Español](../es/product-photography-with-a-phone.md) · [Français](../fr/product-photography-with-a-phone.md) · [Italiano](../it/product-photography-with-a-phone.md) · [Nederlands](../nl/product-photography-with-a-phone.md) · [Português](../pt/product-photography-with-a-phone.md)
+
+> Current offer on [HedaAI](https://hedaai.com/) — $1 per standard set of 12 images with listing copy. Eligible new users get up to $2 in credit. Custom pricing depends on image count.
 
 You don't need a DSLR to sell online — you need a clean, sharp, well-lit photo, and your phone can deliver one. **Product photography with a phone** is now good enough for Amazon, Shopify, and eBay listings, as long as you control three things: focus, exposure, and light. This guide walks through the exact settings, gridlines, stabilization, lighting setup, and cleanup steps that turn a casual snapshot into a shot that converts.
 
@@ -76,7 +80,7 @@ Once the shot is sharp and well-lit, the background and post-processing decide w
 
 ### Shoot against a clean, simple surface
 
-For [white-background product photography](https://hedaai.com/blog/white-background-product-photography), a roll of white poster paper curved up the wall (a "sweep") removes the horizon line and gives you that seamless studio look. No sweep? A clean white wall and table, or a neutral grey surface, both edit cleanly later.
+For [white-background product photography](white-background-product-photography.md), a roll of white poster paper curved up the wall (a "sweep") removes the horizon line and gives you that seamless studio look. No sweep? A clean white wall and table, or a neutral grey surface, both edit cleanly later.
 
 ### Edit for color and consistency, not tricks
 
@@ -88,3 +92,29 @@ Light, honest editing makes a phone shot pro:
 - **Remove dust, fingerprints, and stray reflections**
 
 Don't over-edit. Buyers who receive a product that looks nothing like the photo leave returns and bad reviews. Accurate beats flattering.
+
+## Turn one phone photo into a full image set
+
+Here's the reality: a single sharp phone photo is a great starting point, but a listing needs a *stack* — a clean main image, lifestyle scenes, detail shots, and A+ banners. Reshooting all of that is where DIY product photography gets slow.
+
+This is exactly where [HedaAI](https://hedaai.com/) fits. You upload your phone photos — one is enough, though a few angles give better results — and it generates a full set of **12 professional e-commerce images** (8 main and gallery shots plus 4 A+ banner images) along with listing copy. It's strongest at exactly what's hard to do by hand on a phone: clean pure-white-background main images, lifestyle scenes, and infographics — no photo studio required.
+
+It costs **$1.00 per product**, and new accounts get **up to $2 in free credits** (about two products free) to try it. A free run gives you a watermarked preview so you can judge quality first; your first payment removes the watermarks and unlocks 2K HD downloads. See [real before-and-after examples](https://hedaai.com/examples) or check the [pricing details](https://hedaai.com/) to compare it against a day of DIY shooting and editing. The better your input phone photo — sharp, well-lit, true color — the better the generated set, so the settings above still pay off.
+
+## The takeaway
+
+Pro-looking product photography with a phone comes down to fundamentals, not gear: shoot on the 1× main lens with gridlines on, tap to lock focus and exposure (and drag exposure down a touch), stabilize on a small tripod with a timer, light from a big window with a white bounce card, and finish with light, honest editing. Get one clean shot dialed in, and you can either repeat the recipe for every angle — or feed that single photo into an AI tool and let it build the rest of the set for you.
+
+## Frequently asked questions
+
+### Can you take professional product photos with a phone?
+
+Yes. A modern phone has more than enough resolution and dynamic range for marketplace product photos. The key is soft, even lighting and a clean background, not the camera.
+
+### What phone camera settings are best for product photos?
+
+Use the main (1x) rear lens, lock focus and exposure with a tap-and-hold, turn on gridlines, and avoid digital zoom. Shoot at the highest resolution in good light rather than relying on night mode.
+
+### How do I get a clean white background with a phone?
+
+Shoot against a sheet of white paper curved up behind the product near a large window, then even out the background in any editor, or use an AI tool to drop in a pure-white background.
